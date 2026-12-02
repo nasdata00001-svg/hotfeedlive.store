@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03 05:58:49",
-  "updated_at_iso": "2026-12-03T05:58:49+09:00",
+  "updated_at": "2026-12-03 07:49:33",
+  "updated_at_iso": "2026-12-03T07:49:33+09:00",
   "timezone": "KST",
   "next_update_in_seconds": 3600,
   "platforms": {
@@ -10,26 +10,26 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "국회 본회의 예산안 통과",
-          "change": "n",
+          "keyword": "825조 예산안 통과",
+          "change": "s",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%EC%98%88%EC%82%B0%EC%95%88%20%ED%86%B5%EA%B3%BC",
+          "url": "https://search.naver.com/search.naver?query=825%EC%A1%B0%20%EC%98%88%EC%82%B0%EC%95%88%20%ED%86%B5%EA%B3%BC",
           "news": []
         },
         {
           "rank": 2,
-          "keyword": "반도체 기술유출 가담 로펌 대표 구속",
+          "keyword": "젠슨 황, AI와 국가안보",
           "change": "n",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%EA%B0%80%EB%8B%B4%20%EB%A1%9C%ED%8E%8C%20%EB%8C%80%ED%91%9C%20%EA%B5%AC%EC%86%8D",
+          "url": "https://search.naver.com/search.naver?query=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%2C%20AI%EC%99%80%20%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4",
           "news": []
         },
         {
           "rank": 3,
-          "keyword": "젠슨 황, GTC 깜짝 등장!",
-          "change": "s",
+          "keyword": "국제유가 호르무즈 상승",
+          "change": "+",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%2C%20GTC%20%EA%B9%9C%EC%A7%9D%20%EB%93%B1%EC%9E%A5%21",
+          "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80%20%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%EC%83%81%EC%8A%B9",
           "news": []
         },
         {
@@ -52,67 +52,67 @@
           "rank": 6,
           "keyword": "#코쿤의비트에_정국의음색이라니",
           "change": "hot",
-          "traffic": "18K",
+          "traffic": "19K",
           "url": "https://x.com/search?q=%23%EC%BD%94%EC%BF%A4%EC%9D%98%EB%B9%84%ED%8A%B8%EC%97%90_%EC%A0%95%EA%B5%AD%EC%9D%98%EC%9D%8C%EC%83%89%EC%9D%B4%EB%9D%BC%EB%8B%88",
           "news": []
         },
         {
           "rank": 7,
-          "keyword": "대치동은마아파트",
+          "keyword": "기상청",
           "change": "new",
-          "traffic": "200+",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%B9%98%EB%8F%99%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8",
+          "traffic": "100+",
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%83%81%EC%B2%AD",
           "news": [
             {
-              "title": "방화2구역 시공사 확정, 방화동 84㎡도 10억 원대로 (서울 상승률이 +0.18%로 낮아진 11월, 강서는 +0.67%)",
-              "url": "https://contents.premium.naver.com/plaform/bg/contents/261202171724001ud"
+              "title": "전북 대체로 흐리고 비…낮 기온 14∼16도",
+              "url": "https://www.yna.co.kr/view/AKR20261203011100055"
             },
             {
-              "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
-              "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html"
+              "title": "전북, 흐리고 낮까지 5~10㎜ 비…낮 최고 14~16도",
+              "url": "https://www.newsis.com/view/NISX20261203_0003893375"
             }
           ]
         },
         {
           "rank": 8,
-          "keyword": "바르셀로나 대 아틀레티코",
+          "keyword": "brentford vs arsenal",
           "change": "new",
-          "traffic": "5000+",
-          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%EB%8C%80%20%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94",
+          "traffic": "200+",
+          "url": "https://www.google.com/search?q=brentford%20vs%20arsenal",
           "news": [
             {
-              "title": "'이강인이 바르셀로나 격침 선봉에 선다' 시메오네의 선택은 투톱, 알바레스와 호흡...야말·하피냐와 정면충돌",
-              "url": "https://www.mt.co.kr/sports/2026/12/03/202612030515772134O"
+              "title": "Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener",
+              "url": "https://www.bbc.com/sport/football/live/cw7v215qdq8yt"
             },
             {
-              "title": "[라리가·라인업] 이강인 ‘선발 출격’ 확정! 1위 FC 바르셀로나 격파→라리가 우승 경쟁 가능성 살릴 수 있을...",
-              "url": "https://sports.khan.co.kr/article/202612030439003"
+              "title": "Licensable picture: Premier League - Brentford v Arsenal",
+              "url": "https://www.reutersconnect.com/item/premier-league-brentford-v-arsenal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzIxSjJJR1U"
             }
           ]
         },
         {
           "rank": 9,
-          "keyword": "브렌트퍼드 대 아스널",
+          "keyword": "배드민턴",
           "change": "new",
           "traffic": "1000+",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90",
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%93%9C%EB%AF%BC%ED%84%B4",
           "news": [
             {
-              "title": "마레스카, \"프리미어리그의 수준은 해마다 올라간다\"",
-              "url": "https://kr.mancity.com/news/mens/enzo-maresca-leeds-preview-december-2026-63931742"
+              "title": "\"안세영 말고 또 누가 있겠나!\" 中도 인정한 '초일류 중의 초일류'...린단-리총웨이도 못한 '세계 최초 4연패' 확실시",
+              "url": "https://www.chosun.com/sports/sports_general/2026/12/02/GA4TMN3CG4YWCM3EMNRTANJVGA/"
             },
             {
-              "title": "\"심판 수준은 오히려 퇴보했다\" 前 PL 주심의 충격적인 내부 비판...아스날-맨시티전 판정은 '중대한 오심'",
-              "url": "https://www.mt.co.kr/sports/2026/12/01/202612011222777301O"
+              "title": "외신도 감탄한 안세영의 한마디, 올해 우승만 11번인데... \"개인전보다 더 진심\" 단체전 동메달 못내 아쉬웠다",
+              "url": "https://www.mt.co.kr/sports/2026/12/03/2026120303483848621"
             }
           ]
         },
         {
           "rank": 10,
-          "keyword": "뒤에 진짜로 돈많은 남자가 있구나",
+          "keyword": "사랑해",
           "change": "hot",
           "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375747683",
+          "url": "https://pann.nate.com/talk/375748869",
           "news": []
         },
         {
@@ -125,15 +125,15 @@
         },
         {
           "rank": 12,
-          "keyword": "'현혹' 수지 송정화 티저 떴다",
+          "keyword": "뒤에 진짜로 돈많은 남자가 있구나",
           "change": "hot",
           "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375747945",
+          "url": "https://pann.nate.com/talk/375747683",
           "news": []
         },
         {
           "rank": 13,
-          "keyword": "미 전문가들 “북한, 비핵화 양보 없이 대중 경협 확대”...중국의 북핵 정책 변화엔 엇갈린 평가",
+          "keyword": "미 전문가들 \"북한, 핵 양보 없이 대중 협력 확대 성과\"",
           "change": "new",
           "traffic": "VOA 한국어 홈페이지",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMmN0YVJKM2xWQTVENGtRVWgzNU5LalNObXNRTkZfblMtT21hWEZ5OUdwRXRmNnlFS0h0WDRNYzEybGZoUFFMVUJHXzJNRk82bXkweV9Xa1Y5dHdvenFmRFVXUjBWLU9tNTliNU5mUWh3Undh0gF3QVVfeXFMT3JZMzFnc0JPYVd0U2Q2M0lTWDRMRi04bTRla2drdnFzcDlLZUlOV1l1eEt4MGdFVzlzcnkyV3lhaHVJbDg2YzR5WGRVbkxCcFRVeVJPZER5R3NIamkxLUx2a0d6RG5nTndaTXVQU0lHWmFqSllJWWs?oc=5",
@@ -149,10 +149,10 @@
         },
         {
           "rank": 15,
-          "keyword": "전국에 비… 아침 기온 크게 올라",
+          "keyword": "내란 2년, 확정 판결은 0건…시민들 법원 향한 분노 커졌다",
           "change": "new",
-          "traffic": "KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYSDVxUE5OSk96MVdadzhlSU1HaXRGTEFzWGxHRWVDaFFDUnZUblBaV3h2TWpybnhCeXpHLVFFaG5ZdE1vZTBFeGN1NnFJaXVWVC1SRzhwaF94eUE?oc=5",
+          "traffic": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZMFNGM2wyUGlscVdmZWhLd2o5YzJkNFdTdVRNY1drSjBuSk1fQUtOcmQ3LUd5V04xV3JXT1NDMnkwcEVfd1dxVFoycG1maGJMaG1DSXhGY0JiZ9IBX0FVX3lxTE80RVQxM2tGNG0tMk1OSU1HNTQ3eXpvSWI5bGdsN1o5am02MDhqX2dWWTViUnJzZlNmTElXTE1RaXlGaFNQcV9Ic0FOT09FS3JOQkJObzNHSFJ3YWtjaFdB?oc=5",
           "news": []
         }
       ]
@@ -182,7 +182,7 @@
           "rank": 3,
           "keyword": "#코쿤의비트에_정국의음색이라니",
           "change": "hot",
-          "traffic": "18K",
+          "traffic": "19K",
           "url": "https://x.com/search?q=%23%EC%BD%94%EC%BF%A4%EC%9D%98%EB%B9%84%ED%8A%B8%EC%97%90_%EC%A0%95%EA%B5%AD%EC%9D%98%EC%9D%8C%EC%83%89%EC%9D%B4%EB%9D%BC%EB%8B%88",
           "news": []
         },
@@ -190,7 +190,7 @@
           "rank": 4,
           "keyword": "#잘알들은주은생일축하함",
           "change": "hot",
-          "traffic": "10K",
+          "traffic": "11K",
           "url": "https://x.com/search?q=%23%EC%9E%98%EC%95%8C%EB%93%A4%EC%9D%80%EC%A3%BC%EC%9D%80%EC%83%9D%EC%9D%BC%EC%B6%95%ED%95%98%ED%95%A8",
           "news": []
         },
@@ -212,14 +212,6 @@
         },
         {
           "rank": 7,
-          "keyword": "#JuunChapter18",
-          "change": "hot",
-          "traffic": "10K",
-          "url": "https://x.com/search?q=%23JuunChapter18",
-          "news": []
-        },
-        {
-          "rank": 8,
           "keyword": "#HAPPY_109_DAY",
           "change": "hot",
           "traffic": "실시간",
@@ -227,11 +219,19 @@
           "news": []
         },
         {
-          "rank": 9,
+          "rank": 8,
           "keyword": "최애 포켓몬 투표 2026",
           "change": "hot",
           "traffic": "실시간",
           "url": "https://x.com/search?q=%EC%B5%9C%EC%95%A0%20%ED%8F%AC%EC%BC%93%EB%AA%AC%20%ED%88%AC%ED%91%9C%202026",
+          "news": []
+        },
+        {
+          "rank": 9,
+          "keyword": "#포켓몬인기투표",
+          "change": "hot",
+          "traffic": "실시간",
+          "url": "https://x.com/search?q=%23%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%9D%B8%EA%B8%B0%ED%88%AC%ED%91%9C",
           "news": []
         },
         {
@@ -252,10 +252,10 @@
         },
         {
           "rank": 12,
-          "keyword": "스포티파이 연말결산",
+          "keyword": "고인의 명복",
           "change": "hot",
           "traffic": "실시간",
-          "url": "https://x.com/search?q=%EC%8A%A4%ED%8F%AC%ED%8B%B0%ED%8C%8C%EC%9D%B4%20%EC%97%B0%EB%A7%90%EA%B2%B0%EC%82%B0",
+          "url": "https://x.com/search?q=%EA%B3%A0%EC%9D%B8%EC%9D%98%20%EB%AA%85%EB%B3%B5",
           "news": []
         },
         {
@@ -268,18 +268,18 @@
         },
         {
           "rank": 14,
-          "keyword": "고인의 명복",
-          "change": "hot",
-          "traffic": "실시간",
-          "url": "https://x.com/search?q=%EA%B3%A0%EC%9D%B8%EC%9D%98%20%EB%AA%85%EB%B3%B5",
-          "news": []
-        },
-        {
-          "rank": 15,
           "keyword": "무도 트리",
           "change": "hot",
           "traffic": "실시간",
           "url": "https://x.com/search?q=%EB%AC%B4%EB%8F%84%20%ED%8A%B8%EB%A6%AC",
+          "news": []
+        },
+        {
+          "rank": 15,
+          "keyword": "트리 올린적도",
+          "change": "hot",
+          "traffic": "실시간",
+          "url": "https://x.com/search?q=%ED%8A%B8%EB%A6%AC%20%EC%98%AC%EB%A6%B0%EC%A0%81%EB%8F%84",
           "news": []
         }
       ]
@@ -291,82 +291,82 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "국회 본회의 예산안 통과",
-          "change": "n",
+          "keyword": "825조 예산안 통과",
+          "change": "s",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%EC%98%88%EC%82%B0%EC%95%88%20%ED%86%B5%EA%B3%BC",
+          "url": "https://search.naver.com/search.naver?query=825%EC%A1%B0%20%EC%98%88%EC%82%B0%EC%95%88%20%ED%86%B5%EA%B3%BC",
           "news": []
         },
         {
           "rank": 2,
-          "keyword": "반도체 기술유출 가담 로펌 대표 구속",
+          "keyword": "젠슨 황, AI와 국가안보",
           "change": "n",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EB%B0%98%EB%8F%84%EC%B2%B4%20%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%EA%B0%80%EB%8B%B4%20%EB%A1%9C%ED%8E%8C%20%EB%8C%80%ED%91%9C%20%EA%B5%AC%EC%86%8D",
+          "url": "https://search.naver.com/search.naver?query=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%2C%20AI%EC%99%80%20%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4",
           "news": []
         },
         {
           "rank": 3,
-          "keyword": "젠슨 황, GTC 깜짝 등장!",
-          "change": "s",
+          "keyword": "국제유가 호르무즈 상승",
+          "change": "+",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%2C%20GTC%20%EA%B9%9C%EC%A7%9D%20%EB%93%B1%EC%9E%A5%21",
+          "url": "https://search.naver.com/search.naver?query=%EA%B5%AD%EC%A0%9C%EC%9C%A0%EA%B0%80%20%ED%98%B8%EB%A5%B4%EB%AC%B4%EC%A6%88%20%EC%83%81%EC%8A%B9",
           "news": []
         },
         {
           "rank": 4,
-          "keyword": "김예진 치어리더의 완벽한 준비",
-          "change": "n",
+          "keyword": "러트닉 상원 증언",
+          "change": "-",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%98%88%EC%A7%84%20%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94%EC%9D%98%20%EC%99%84%EB%B2%BD%ED%95%9C%20%EC%A4%80%EB%B9%84",
+          "url": "https://search.naver.com/search.naver?query=%EB%9F%AC%ED%8A%B8%EB%8B%89%20%EC%83%81%EC%9B%90%20%EC%A6%9D%EC%96%B8",
           "news": []
         },
         {
           "rank": 5,
-          "keyword": "남경주 탄원서 철회",
-          "change": "s",
+          "keyword": "김정은 시진핑 공동인식",
+          "change": "n",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EB%82%A8%EA%B2%BD%EC%A3%BC%20%ED%83%84%EC%9B%90%EC%84%9C%20%EC%B2%A0%ED%9A%8C",
+          "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%EC%8B%9C%EC%A7%84%ED%95%91%20%EA%B3%B5%EB%8F%99%EC%9D%B8%EC%8B%9D",
           "news": []
         },
         {
           "rank": 6,
-          "keyword": "한지 유네스코 등재",
-          "change": "s",
+          "keyword": "나는 솔로",
+          "change": "-",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%ED%95%9C%EC%A7%80%20%EC%9C%A0%EB%84%A4%EC%8A%A4%EC%BD%94%20%EB%93%B1%EC%9E%AC",
+          "url": "https://search.naver.com/search.naver?query=%EB%82%98%EB%8A%94%20%EC%86%94%EB%A1%9C",
           "news": []
         },
         {
           "rank": 7,
-          "keyword": "김건희 매관매직 상고심",
-          "change": "+",
+          "keyword": "배드민턴",
+          "change": "n",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EA%B9%80%EA%B1%B4%ED%9D%AC%20%EB%A7%A4%EA%B4%80%EB%A7%A4%EC%A7%81%20%EC%83%81%EA%B3%A0%EC%8B%AC",
+          "url": "https://search.naver.com/search.naver?query=%EB%B0%B0%EB%93%9C%EB%AF%BC%ED%84%B4",
           "news": []
         },
         {
           "rank": 8,
-          "keyword": "포드",
-          "change": "n",
+          "keyword": "윤다훈 미혼부 고백",
+          "change": "+",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%ED%8F%AC%EB%93%9C",
+          "url": "https://search.naver.com/search.naver?query=%EC%9C%A4%EB%8B%A4%ED%9B%88%20%EB%AF%B8%ED%98%BC%EB%B6%80%20%EA%B3%A0%EB%B0%B1",
           "news": []
         },
         {
           "rank": 9,
-          "keyword": "도로공사 정관장 단독",
+          "keyword": "이강인 바르셀로나전 선발",
           "change": "n",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8B%A8%EB%8F%85",
+          "url": "https://search.naver.com/search.naver?query=%EC%9D%B4%EA%B0%95%EC%9D%B8%20%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%EC%A0%84%20%EC%84%A0%EB%B0%9C",
           "news": []
         },
         {
           "rank": 10,
-          "keyword": "원태인",
-          "change": "n",
+          "keyword": "워런 버핏 별세",
+          "change": "+",
           "traffic": "실시간",
-          "url": "https://search.naver.com/search.naver?query=%EC%9B%90%ED%83%9C%EC%9D%B8",
+          "url": "https://search.naver.com/search.naver?query=%EC%9B%8C%EB%9F%B0%20%EB%B2%84%ED%95%8F%20%EB%B3%84%EC%84%B8",
           "news": []
         }
       ]
@@ -378,171 +378,171 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "대치동은마아파트",
+          "keyword": "기상청",
           "change": "new",
-          "traffic": "200+",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%B9%98%EB%8F%99%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8",
+          "traffic": "100+",
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%83%81%EC%B2%AD",
           "news": [
             {
-              "title": "방화2구역 시공사 확정, 방화동 84㎡도 10억 원대로 (서울 상승률이 +0.18%로 낮아진 11월, 강서는 +0.67%)",
-              "url": "https://contents.premium.naver.com/plaform/bg/contents/261202171724001ud"
+              "title": "전북 대체로 흐리고 비…낮 기온 14∼16도",
+              "url": "https://www.yna.co.kr/view/AKR20261203011100055"
             },
             {
-              "title": "대치 은마, 상가에 또 재건축 발목…\"1.5조 더 낼 수도\" 무슨 일?",
-              "url": "https://realty.chosun.com/site/data/html_dir/2026/12/02/2026120202352.html"
+              "title": "전북, 흐리고 낮까지 5~10㎜ 비…낮 최고 14~16도",
+              "url": "https://www.newsis.com/view/NISX20261203_0003893375"
             }
           ]
         },
         {
           "rank": 2,
-          "keyword": "바르셀로나 대 아틀레티코",
+          "keyword": "brentford vs arsenal",
           "change": "new",
-          "traffic": "5000+",
-          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%EB%8C%80%20%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94",
+          "traffic": "200+",
+          "url": "https://www.google.com/search?q=brentford%20vs%20arsenal",
           "news": [
             {
-              "title": "'이강인이 바르셀로나 격침 선봉에 선다' 시메오네의 선택은 투톱, 알바레스와 호흡...야말·하피냐와 정면충돌",
-              "url": "https://www.mt.co.kr/sports/2026/12/03/202612030515772134O"
+              "title": "Brentford 1-1 Arsenal: Dango Ouattara cancels out Eberechi Eze opener",
+              "url": "https://www.bbc.com/sport/football/live/cw7v215qdq8yt"
             },
             {
-              "title": "[라리가·라인업] 이강인 ‘선발 출격’ 확정! 1위 FC 바르셀로나 격파→라리가 우승 경쟁 가능성 살릴 수 있을...",
-              "url": "https://sports.khan.co.kr/article/202612030439003"
+              "title": "Licensable picture: Premier League - Brentford v Arsenal",
+              "url": "https://www.reutersconnect.com/item/premier-league-brentford-v-arsenal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzIxSjJJR1U"
             }
           ]
         },
         {
           "rank": 3,
-          "keyword": "브렌트퍼드 대 아스널",
+          "keyword": "배드민턴",
           "change": "new",
           "traffic": "1000+",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90",
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%93%9C%EB%AF%BC%ED%84%B4",
           "news": [
             {
-              "title": "마레스카, \"프리미어리그의 수준은 해마다 올라간다\"",
-              "url": "https://kr.mancity.com/news/mens/enzo-maresca-leeds-preview-december-2026-63931742"
+              "title": "\"안세영 말고 또 누가 있겠나!\" 中도 인정한 '초일류 중의 초일류'...린단-리총웨이도 못한 '세계 최초 4연패' 확실시",
+              "url": "https://www.chosun.com/sports/sports_general/2026/12/02/GA4TMN3CG4YWCM3EMNRTANJVGA/"
             },
             {
-              "title": "\"심판 수준은 오히려 퇴보했다\" 前 PL 주심의 충격적인 내부 비판...아스날-맨시티전 판정은 '중대한 오심'",
-              "url": "https://www.mt.co.kr/sports/2026/12/01/202612011222777301O"
+              "title": "외신도 감탄한 안세영의 한마디, 올해 우승만 11번인데... \"개인전보다 더 진심\" 단체전 동메달 못내 아쉬웠다",
+              "url": "https://www.mt.co.kr/sports/2026/12/03/2026120303483848621"
             }
           ]
         },
         {
           "rank": 4,
-          "keyword": "첼시",
+          "keyword": "погода",
           "change": "new",
-          "traffic": "200+",
-          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C",
+          "traffic": "1000+",
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0",
           "news": [
             {
-              "title": "조르지뉴, 도핑 검사서 양성 반응…최대 4년 출전 정지 징계 가능성",
-              "url": "https://sports.khan.co.kr/article/202612021615003"
+              "title": "От -13°С до -48°С: Прогноз погоды на 3 декабря 2026",
+              "url": "https://ysia.ru/ot-13-s-do-48-s-prognoz-pogodv-na-3-dekabrya-2026/"
             },
             {
-              "title": "충격! '발롱도르 3위' 첼시·아스널 출신 MF, 도핑 검사 양성 반응…아내 약 '잘못 복용 주장' 조르지뉴, 최대 4년 출전 정지 위기",
-              "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1023091"
+              "title": "Погода в Якутии 3 декабря: морозы усилятся до -48 градусов",
+              "url": "https://yakutia-daily.ru/pogoda-v-yakutii-3-dekabrya-morozy-usilyatsya-do-48-gradusov/"
             }
           ]
         },
         {
           "rank": 5,
-          "keyword": "뉴캐슬 대 맨유",
+          "keyword": "머무르",
           "change": "new",
-          "traffic": "2000+",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%BA%90%EC%8A%AC%20%EB%8C%80%20%EB%A7%A8%EC%9C%A0",
+          "traffic": "200+",
+          "url": "https://www.google.com/search?q=%EB%A8%B8%EB%AC%B4%EB%A5%B4",
           "news": [
             {
-              "title": "‘포체티노 체제 2패 0-8’ 맨유, 꼴찌 추락 위기 벗어날까‘ 승리 절실’",
-              "url": "https://sports.donga.com/sports/article/all/20261202/135133451/1"
+              "title": "멜론 이어 음악방송까지 1위 휩쓴 AI 음악 창조자들",
+              "url": "https://www.chosun.com/entertainments/music/2026/12/03/AJJUIBNMOZCD5PDIBXS5D3WDXU/"
             },
             {
-              "title": "EPL 맨유의 몰락…원인은?",
-              "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261201010000432"
+              "title": "AI 노래 최초 ‘음방 1위’ 머물러...“AI한테 느낀 위기감, AI로 돌파했죠.”",
+              "url": "https://www.chosun.com/culture-life/culture_general/2026/12/03/G5XB3MCB5RBR3OE4LVNWLCEGQA/"
             }
           ]
         },
         {
           "rank": 6,
-          "keyword": "레알마드리드",
+          "keyword": "예산",
           "change": "new",
-          "traffic": "100+",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C",
+          "traffic": "200+",
+          "url": "https://www.google.com/search?q=%EC%98%88%EC%82%B0",
           "news": [
             {
-              "title": "12월 2일 이적 소식: 맨유, 말렌 영입, 레알 마드리드, 체르키 영입.",
-              "url": "https://www.vietnam.vn/ko/tin-tuc-ve-chuyen-nhuong-2-12-mu-ky-malen-real-madrid-mua-cherki"
+              "title": "역대 최대 '825조' 새해 예산안 국회 통과‥2년 연속 법정시한 준수",
+              "url": "https://imnews.imbc.com/news/2026/politics/article/6870483_36911.html"
             },
             {
-              "title": "[오피셜] ‘라리가 양대산맥’ 바르셀로나 플릭-레알 무리뉴가 ‘승격팀 돌풍’에 밀렸다...라싱 감독, 라리가 11월 이달의 감독 선정",
-              "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=101679"
+              "title": "825조 사상 최대 내년도 예산안 처리…“국채 발행 줄이고 지방 지원 확대”",
+              "url": "https://news.kbs.co.kr/news/view.do?ncd=8728858"
             }
           ]
         },
         {
           "rank": 7,
-          "keyword": "포드",
+          "keyword": "이소나",
           "change": "new",
-          "traffic": "200+",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EB%93%9C",
+          "traffic": "500+",
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%86%8C%EB%82%98",
           "news": [
             {
-              "title": "포드, 독일 ‘100년 역사’ 등지고 자동차 생산 중단···“높은 생산비용과 중국 업체 경쟁 탓”",
-              "url": "https://www.khan.co.kr/article/202612021645001"
+              "title": "[TV조선] 비밀 병기들의 대결",
+              "url": "https://www.chosun.com/culture-life/culture_general/2026/12/03/BO6ABHLDKNDI5KSTY3ICUL4HWA/"
             },
             {
-              "title": "[광화문에서/박재명]지금 독일車 위기를 분석해야 할 이유",
-              "url": "https://www.donga.com/news/Opinion/article/all/20261201/135125825/2"
+              "title": "“교도소 드나들어” 이소나 비밀 병기 누군데? (미스트롯 포유)",
+              "url": "https://sports.donga.com/ent/article/all/20261202/135127490/1"
             }
           ]
         },
         {
           "rank": 8,
-          "keyword": "블루 아카이브",
+          "keyword": "치어리더",
           "change": "new",
-          "traffic": "200+",
-          "url": "https://www.google.com/search?q=%EB%B8%94%EB%A3%A8%20%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C",
+          "traffic": "500+",
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94",
           "news": [
             {
-              "title": "핵심 개발정보 유출 의혹에…넥슨 노조 “동료 노력·신뢰 훼손”",
-              "url": "https://www.dt.co.kr/article/12098378"
+              "title": "'5연패' 친정팀 응원하러 김연경이 오자…눈빛부터 달라진(?) 흥국생명 선수들",
+              "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873997"
             },
             {
-              "title": "디나미스원, \"넥슨게임즈가 사실과 다른 주장을 하고 있다\"",
-              "url": "https://www.thisisgame.com/articles/433728"
+              "title": "흥국생명, '킨델란 시프트'로 연패 끊었지만…여전한 중앙 고민",
+              "url": "https://www.news1.kr/sports/volleyball/6374064"
             }
           ]
         },
         {
           "rank": 9,
-          "keyword": "맨 시티 대 리즈 유나이티드",
+          "keyword": "real sociedad vs real madrid standings",
           "change": "new",
-          "traffic": "2000+",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C",
+          "traffic": "200+",
+          "url": "https://www.google.com/search?q=real%20sociedad%20vs%20real%20madrid%20standings",
           "news": [
             {
-              "title": "Premier League: Man Utd behind and bottom, Man City, Arsenal, Palace and Everton lead",
-              "url": "https://www.bbc.com/sport/football/live/ckwy9x2ywvxpt"
+              "title": "Real Sociedad 0-4 Real Madrid: Los Blancos cruise despite Jude Bellingham's absence",
+              "url": "https://www.bbc.com/sport/football/live/c62klnj3x7v1t"
             },
             {
-              "title": "Manchester City vs Leeds United: Premier League preview, team news, stats & head-to-head",
-              "url": "https://www.bbc.com/sport/football/live/cmlyw1l747jgt"
+              "title": "Real Sociedad 0-4 Real Madrid (Dec 2, 2026) Game Analysis",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401882698"
             }
           ]
         },
         {
           "rank": 10,
-          "keyword": "리버풀 대 선덜랜드",
+          "keyword": "한일전",
           "change": "new",
-          "traffic": "2000+",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C",
+          "traffic": "1000+",
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%9D%BC%EC%A0%84",
           "news": [
             {
-              "title": "이라올라: 에버튼전 승리 못해 승점 2점 잃은 기분이지만, 승점 1점도 최악은 아니다",
-              "url": "https://m.dongqiudi.com/ko/article/100070957"
+              "title": "韓 U-17 대표팀, ‘숙적’ 日에 0-3 완패…17세 이하 월드컵 16강행 무산",
+              "url": "https://www.donga.com/news/Sports/article/all/20261202/135127493/1"
             },
             {
-              "title": "프리미어 리그 13라운드 경기 일정: 리버풀과 맨시티의 경기, 맨유는 어려움에 직면.",
-              "url": "https://www.vietnam.vn/ko/lich-thi-dau-ngoai-hang-anh-vong-13-liverpool-man-city-ra-san-mu-gap-kho"
+              "title": "U-17 축구대표팀, 월드컵 32강전서 일본에 0 대 3 완패",
+              "url": "https://imnews.imbc.com/news/2026/sports/article/6870163_36946.html"
             }
           ]
         }
@@ -555,82 +555,82 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "국회 본회의 통과",
+          "keyword": "예산안 국회 통과",
           "change": "s",
           "traffic": "실시간",
-          "url": "https://search.daum.net/nate?q=%EA%B5%AD%ED%9A%8C%20%EB%B3%B8%ED%9A%8C%EC%9D%98%20%ED%86%B5%EA%B3%BC",
+          "url": "https://search.daum.net/nate?q=%EC%98%88%EC%82%B0%EC%95%88%20%EA%B5%AD%ED%9A%8C%20%ED%86%B5%EA%B3%BC",
           "news": []
         },
         {
           "rank": 2,
-          "keyword": "나는 솔로",
-          "change": "+",
-          "traffic": "+8",
-          "url": "https://search.daum.net/nate?q=%EB%82%98%EB%8A%94%20%EC%86%94%EB%A1%9C",
+          "keyword": "젠슨 황 GTC",
+          "change": "n",
+          "traffic": "실시간",
+          "url": "https://search.daum.net/nate?q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20GTC",
           "news": []
         },
         {
           "rank": 3,
-          "keyword": "김예진 치어리더",
-          "change": "-",
-          "traffic": "-1",
-          "url": "https://search.daum.net/nate?q=%EA%B9%80%EC%98%88%EC%A7%84%20%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94",
+          "keyword": "윤다훈 미혼부 고백",
+          "change": "+",
+          "traffic": "+1",
+          "url": "https://search.daum.net/nate?q=%EC%9C%A4%EB%8B%A4%ED%9B%88%20%EB%AF%B8%ED%98%BC%EB%B6%80%20%EA%B3%A0%EB%B0%B1",
           "news": []
         },
         {
           "rank": 4,
-          "keyword": "젠슨 황",
+          "keyword": "나는 솔로",
           "change": "-",
           "traffic": "-1",
-          "url": "https://search.daum.net/nate?q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9",
+          "url": "https://search.daum.net/nate?q=%EB%82%98%EB%8A%94%20%EC%86%94%EB%A1%9C",
           "news": []
         },
         {
           "rank": 5,
-          "keyword": "베스티 5년 1억",
-          "change": "+",
-          "traffic": "+2",
-          "url": "https://search.daum.net/nate?q=%EB%B2%A0%EC%8A%A4%ED%8B%B0%205%EB%85%84%201%EC%96%B5",
+          "keyword": "이강인 선발 출격",
+          "change": "s",
+          "traffic": "실시간",
+          "url": "https://search.daum.net/nate?q=%EC%9D%B4%EA%B0%95%EC%9D%B8%20%EC%84%A0%EB%B0%9C%20%EC%B6%9C%EA%B2%A9",
           "news": []
         },
         {
           "rank": 6,
-          "keyword": "100일의 거짓말",
+          "keyword": "뉴욕증시 혼조",
           "change": "n",
+          "traffic": "실시간",
+          "url": "https://search.daum.net/nate?q=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20%ED%98%BC%EC%A1%B0",
+          "news": []
+        },
+        {
+          "rank": 7,
+          "keyword": "베스티",
+          "change": "s",
+          "traffic": "실시간",
+          "url": "https://search.daum.net/nate?q=%EB%B2%A0%EC%8A%A4%ED%8B%B0",
+          "news": []
+        },
+        {
+          "rank": 8,
+          "keyword": "100일의 거짓말",
+          "change": "s",
           "traffic": "실시간",
           "url": "https://search.daum.net/nate?q=100%EC%9D%BC%EC%9D%98%20%EA%B1%B0%EC%A7%93%EB%A7%90",
           "news": []
         },
         {
-          "rank": 7,
-          "keyword": "가담 로펌 구속",
-          "change": "n",
-          "traffic": "실시간",
-          "url": "https://search.daum.net/nate?q=%EA%B0%80%EB%8B%B4%20%EB%A1%9C%ED%8E%8C%20%EA%B5%AC%EC%86%8D",
-          "news": []
-        },
-        {
-          "rank": 8,
-          "keyword": "정관장 꺾고 선두",
-          "change": "+",
-          "traffic": "+1",
-          "url": "https://search.daum.net/nate?q=%EC%A0%95%EA%B4%80%EC%9E%A5%20%EA%BA%BE%EA%B3%A0%20%EC%84%A0%EB%91%90",
-          "news": []
-        },
-        {
           "rank": 9,
-          "keyword": "성폭행 남경주 탄원서",
+          "keyword": "김정은 마무리",
           "change": "n",
           "traffic": "실시간",
-          "url": "https://search.daum.net/nate?q=%EC%84%B1%ED%8F%AD%ED%96%89%20%EB%82%A8%EA%B2%BD%EC%A3%BC%20%ED%83%84%EC%9B%90%EC%84%9C",
+          "url": "https://search.daum.net/nate?q=%EA%B9%80%EC%A0%95%EC%9D%80%20%EB%A7%88%EB%AC%B4%EB%A6%AC",
           "news": []
         },
         {
           "rank": 10,
-          "keyword": "윤다훈",
-          "change": "n",
-          "traffic": "실시간",
-          "url": "https://search.daum.net/nate?q=%EC%9C%A4%EB%8B%A4%ED%9B%88",
+          "keyword": "2026년 3일",
+          "change": "-",
+          "traffic": "-1",
+          "url": "https://search.daum.net/nate?q=2026%EB%85%84%203%EC%9D%BC",
           "news": []
         }
       ]
@@ -642,82 +642,82 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "이번엔 절대 안 팔겠다는 개미들…\"태원이형 말이 맞았다\" [분석+]",
+          "keyword": "편의점이 외국인에 판촉하는 메가커피 캔디… 정작 중국산",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/015/0005361281?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/366/0001209006?ntype=RANKING",
           "news": []
         },
         {
           "rank": 2,
-          "keyword": "\"윤석열이 옳았다\" 신당 창당…급기야 \"계엄령 재연\" 기행",
+          "keyword": "딸들에 '술 탄 분유' 먹이고 성추행…40대 아버지 '징역 7년'",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/437/0000523632?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/666/0000134837?ntype=RANKING",
           "news": []
         },
         {
           "rank": 3,
-          "keyword": "“엄마, 엄마…” 세종 중학교 피습 희생자 빈소에 이어진 눈물",
+          "keyword": "“감기인 줄 알았는데” RSV 환자 급증…영유아 특히 위험",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/087/0001234939?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/056/0012305774?ntype=RANKING",
           "news": []
         },
         {
           "rank": 4,
-          "keyword": "[포착]“검은 연기 뒤덮은 여의도”…파크원 빌딩 화재, 30분 만에 초기 진화",
+          "keyword": "김장 끝내고 간 목욕탕, 엄마 몸을 보고 울 뻔했다",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/081/0003705489?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/047/0002538109?ntype=RANKING",
           "news": []
         },
         {
           "rank": 5,
-          "keyword": "\"울면서 버티라더니\" 삼전·닉스 정말 폭등 앞뒀나…다시 찾아온 '그때 그 신호'",
+          "keyword": "아내 친구와 28년 동거…'원칙 주의자' 워런 버핏의 기묘한 삼각관계",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/277/0005851106?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/421/0009323752?ntype=RANKING",
           "news": []
         },
         {
           "rank": 6,
-          "keyword": "“엄마 왜 저기 있어” 영정 가리킨 어린 남매…교직원 빈소 눈물바다",
+          "keyword": "\"용돈 줄게, 책임져라\" 택시기사가 40분간 성희롱...녹취 공개 '충격'",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/025/0003569587?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/008/0005449932?ntype=RANKING",
           "news": []
         },
         {
           "rank": 7,
-          "keyword": "매일 콜라 5캔 마시던 버핏…코카콜라의 추모 메시지는?",
+          "keyword": "[날씨클릭] 연일 이례적으로 포근한 겨울…낮까지 전국 비바람",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/005/0001888845?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/422/0000932417?ntype=RANKING",
           "news": []
         },
         {
           "rank": 8,
-          "keyword": "“불륜녀와 성관계 몇번했냐” 질문까지…젠슨 황, 中우회반출 사실 결국 인정",
+          "keyword": "\"7만전자·25만닉스 때와 닮았다\"…개미들 설렐 '희소식'",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/009/0005772534?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/018/0006418932?ntype=RANKING",
           "news": []
         },
         {
           "rank": 9,
-          "keyword": "[단독] 경찰, 정원오 前 서울시장 후보 ‘칸쿤 출장 의혹’ 무혐의 종결",
+          "keyword": "스토킹 파면 7일 만에 흉기 참극…세종 교직원 살해 피의자 구속",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/023/0004013074?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/656/0000194320?ntype=RANKING",
           "news": []
         },
         {
           "rank": 10,
-          "keyword": "몸살 나은 뒤에도 가슴 답답…CT 찍고 17일 만에 숨진 39세 여성, 무슨 일이",
+          "keyword": "\"울면서 버티라더니\" 삼전·닉스 정말 폭등 앞뒀나…다시 찾아온 '그때 그 신호'",
           "change": "hot",
           "traffic": "랭킹뉴스",
-          "url": "https://n.news.naver.com/article/022/0004179701?ntype=RANKING",
+          "url": "https://n.news.naver.com/article/277/0005851106?ntype=RANKING",
           "news": []
         }
       ]
@@ -729,10 +729,10 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "뒤에 진짜로 돈많은 남자가 있구나",
+          "keyword": "사랑해",
           "change": "hot",
           "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375747683",
+          "url": "https://pann.nate.com/talk/375748869",
           "news": []
         },
         {
@@ -745,6 +745,14 @@
         },
         {
           "rank": 3,
+          "keyword": "뒤에 진짜로 돈많은 남자가 있구나",
+          "change": "hot",
+          "traffic": "커뮤니티",
+          "url": "https://pann.nate.com/talk/375747683",
+          "news": []
+        },
+        {
+          "rank": 4,
           "keyword": "'현혹' 수지 송정화 티저 떴다",
           "change": "hot",
           "traffic": "커뮤니티",
@@ -752,7 +760,7 @@
           "news": []
         },
         {
-          "rank": 4,
+          "rank": 5,
           "keyword": "콘서트만 하면 적자 나는 이유.jpg",
           "change": "hot",
           "traffic": "커뮤니티",
@@ -760,7 +768,7 @@
           "news": []
         },
         {
-          "rank": 5,
+          "rank": 6,
           "keyword": "와 안유진 어케 했냐",
           "change": "hot",
           "traffic": "커뮤니티",
@@ -768,19 +776,11 @@
           "news": []
         },
         {
-          "rank": 6,
+          "rank": 7,
           "keyword": "이게 진짜 13살짜리 얼굴이라고...",
           "change": "hot",
           "traffic": "커뮤니티",
           "url": "https://pann.nate.com/talk/375748021",
-          "news": []
-        },
-        {
-          "rank": 7,
-          "keyword": "사랑해",
-          "change": "hot",
-          "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375748869",
           "news": []
         },
         {
@@ -801,14 +801,6 @@
         },
         {
           "rank": 10,
-          "keyword": "김장이야기인데 제가 예민한건지 댓글로 알려주세요! ...",
-          "change": "hot",
-          "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375748173",
-          "news": []
-        },
-        {
-          "rank": 11,
           "keyword": "제시카랑 오아 똑 닮았다",
           "change": "hot",
           "traffic": "커뮤니티",
@@ -816,15 +808,15 @@
           "news": []
         },
         {
-          "rank": 12,
-          "keyword": "누굴 좋아하면 하는 행동",
+          "rank": 11,
+          "keyword": "김장이야기인데 제가 예민한건지 댓글로 알려주세요! ...",
           "change": "hot",
           "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375748515",
+          "url": "https://pann.nate.com/talk/375748173",
           "news": []
         },
         {
-          "rank": 13,
+          "rank": 12,
           "keyword": "남친엄마 부담스럽네요",
           "change": "hot",
           "traffic": "커뮤니티",
@@ -832,7 +824,7 @@
           "news": []
         },
         {
-          "rank": 14,
+          "rank": 13,
           "keyword": "유리: 다시는 유행해서는 안 될 바지 1위",
           "change": "hot",
           "traffic": "커뮤니티",
@@ -840,11 +832,19 @@
           "news": []
         },
         {
-          "rank": 15,
-          "keyword": "그녀는",
+          "rank": 14,
+          "keyword": "누굴 좋아하면 하는 행동",
           "change": "hot",
           "traffic": "커뮤니티",
-          "url": "https://pann.nate.com/talk/375748234",
+          "url": "https://pann.nate.com/talk/375748515",
+          "news": []
+        },
+        {
+          "rank": 15,
+          "keyword": "사람들 스타벅스 불매 진짜 제대로 하나보네",
+          "change": "hot",
+          "traffic": "커뮤니티",
+          "url": "https://pann.nate.com/talk/375748076",
           "news": []
         }
       ]
@@ -856,7 +856,7 @@
       "items": [
         {
           "rank": 1,
-          "keyword": "미 전문가들 “북한, 비핵화 양보 없이 대중 경협 확대”...중국의 북핵 정책 변화엔 엇갈린 평가",
+          "keyword": "미 전문가들 \"북한, 핵 양보 없이 대중 협력 확대 성과\"",
           "change": "new",
           "traffic": "VOA 한국어 홈페이지",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UMmN0YVJKM2xWQTVENGtRVWgzNU5LalNObXNRTkZfblMtT21hWEZ5OUdwRXRmNnlFS0h0WDRNYzEybGZoUFFMVUJHXzJNRk82bXkweV9Xa1Y5dHdvenFmRFVXUjBWLU9tNTliNU5mUWh3Undh0gF3QVVfeXFMT3JZMzFnc0JPYVd0U2Q2M0lTWDRMRi04bTRla2drdnFzcDlLZUlOV1l1eEt4MGdFVzlzcnkyV3lhaHVJbDg2YzR5WGRVbkxCcFRVeVJPZER5R3NIamkxLUx2a0d6RG5nTndaTXVQU0lHWmFqSllJWWs?oc=5",
@@ -872,14 +872,30 @@
         },
         {
           "rank": 3,
-          "keyword": "전국에 비… 아침 기온 크게 올라",
+          "keyword": "내란 2년, 확정 판결은 0건…시민들 법원 향한 분노 커졌다",
           "change": "new",
-          "traffic": "KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYSDVxUE5OSk96MVdadzhlSU1HaXRGTEFzWGxHRWVDaFFDUnZUblBaV3h2TWpybnhCeXpHLVFFaG5ZdE1vZTBFeGN1NnFJaXVWVC1SRzhwaF94eUE?oc=5",
+          "traffic": "경향신문",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZMFNGM2wyUGlscVdmZWhLd2o5YzJkNFdTdVRNY1drSjBuSk1fQUtOcmQ3LUd5V04xV3JXT1NDMnkwcEVfd1dxVFoycG1maGJMaG1DSXhGY0JiZ9IBX0FVX3lxTE80RVQxM2tGNG0tMk1OSU1HNTQ3eXpvSWI5bGdsN1o5am02MDhqX2dWWTViUnJzZlNmTElXTE1RaXlGaFNQcV9Ic0FOT09FS3JOQkJObzNHSFJ3YWtjaFdB?oc=5",
           "news": []
         },
         {
           "rank": 4,
+          "keyword": "광장서 하나된 빛, 국정에 스미길 바란 2년",
+          "change": "new",
+          "traffic": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XNGtJSnVCWkp2ZmFzQWFhelFEblM0TFBudjFVeXFaQWR3NXNfWnA2X3VTcUxqbzNDRnZLSENQaUQzR3hNVUFVdTJVMjBkX1dOck81SDJVcUtJanVFWlZadEVnc3Y?oc=5",
+          "news": []
+        },
+        {
+          "rank": 5,
+          "keyword": "루비오 “트럼프, 김정은 만날 의향 있지만 회담 간절하진 않아”",
+          "change": "new",
+          "traffic": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ObFIzV2dmS1gxWm1ZSXJLbDhMVTJtZDBOYkZMQkRoYktWTGwtWHJEVXBnaUNZajBFa05aVUNjV05oT3ZSaDNWVTFoeHNhdS0yaEpuelMwYlg5Mi15UzhqOWtiOWFxMmh2RXpFenlQVQ?oc=5",
+          "news": []
+        },
+        {
+          "rank": 6,
           "keyword": "전국법관대표회의가 간과한 조희대 대법원의 헌법상 책무",
           "change": "new",
           "traffic": "뉴스타파",
@@ -887,39 +903,15 @@
           "news": []
         },
         {
-          "rank": 5,
-          "keyword": "루비오 미 국무장관 “우크라전, 나토 영토로 번질 위험 커져”",
-          "change": "new",
-          "traffic": "KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fUFZ5SERyY2tHZU82ZndfWVJpMTNxcko4b0dudks4UWN1c0pJR24xUV80ZmtTRGgwUlFlVEdhenYtZDY3RnRsTW40b3pReVFCWWJ2Mjd5cUd2eDA?oc=5",
-          "news": []
-        },
-        {
-          "rank": 6,
-          "keyword": "김건희 '매관매직' 오늘 대법 선고...징역 5년 유지될까",
-          "change": "new",
-          "traffic": "YTN",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84bnBGX3RyT0ZiQmFtOHRWd1R3bklPcDVHUHlJcUpONkQtVGpPZl9NdW9JYWNGdHFRdU5VSWdkWHBVLWpFMFdtbmRpWlBtWU5lS3lvVjI3TTJJbV9HZFE?oc=5",
-          "news": []
-        },
-        {
           "rank": 7,
-          "keyword": "2037년 정년 65세 로드맵 제시…노사 합의 불발에 與입법 추진",
+          "keyword": "대구시. 2차 공공기관 이전 총력 대응",
           "change": "new",
-          "traffic": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWNGZxV0R3TFBEN3BhQmZHRU00QTRDVEtDWVJCYks2d0FuZXA2SXZCV3NYMVJDbWxWaVhzVWh4RWlESXlSb083c213VDdqQkZKQl9jOTdXYUN2VzTSAWBBVV95cUxNMjZpNEdlRlVZWmZoTE53Z2FjcDQ2eGVzMGVVRUtyMEFnRF9VYWxMbGhIcHEzcVN4R3VPVVBLallvd2RFVnZha2YxYTNsZEpnLXhUQTBfT2NxT0J4b1MtYTU?oc=5",
+          "traffic": "데일리대구경북뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xWmRSSGNmU1p1MUt5NWp4ZW5Kcm1RbzZya1lnUVE1YkZWVm94aUpsLUh5bHYwbURXSXJZU184NXRXX1ppbWtvenNnTGJLWFJqN3BJOTdweXdfZkJ1dDV3UGRiTU1Odw?oc=5",
           "news": []
         },
         {
           "rank": 8,
-          "keyword": "한양대 논술고사장서 커닝한 20대 \"세무냥이 모방\"",
-          "change": "new",
-          "traffic": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb0N5R1JCbTFJQ05rR2Z2XzR2VEd0Q0otRU1oM3Z3OGVLWnVTSmVFNmN5bmlSdTlDR2JBTHZqdXBVOVFXMnhaNjNjYkhoNG9JaFRMbXA3SlExZFhTczIwLW1LZGNNa2kzZENETWh5RXZlV2oyejBuRjltVmtGMUZ5WU9NOEpMZjRpbHpDOEpETXA?oc=5",
-          "news": []
-        },
-        {
-          "rank": 9,
           "keyword": "\"눈빛이 이상했어요\"…세종 중학교 흉기난동 피의자 옛 동료 증언",
           "change": "new",
           "traffic": "뉴스1",
@@ -927,15 +919,31 @@
           "news": []
         },
         {
-          "rank": 10,
-          "keyword": "대전서 여성 ‘흉기 살해’ 30대 남성, 카드론 갚으려 61만원 뺏었다",
+          "rank": 9,
+          "keyword": "[속보] 한양대 등 논술시험 부정행위 20대 구속…\"범죄 중대성 인정\"",
           "change": "new",
-          "traffic": "한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SX2FFSXVPOTVCaERTQXRvbUFiR21BMlo5S3cxV3JwZl9ZNktpaUg3MmJjc3ZhUnBGTkJTUUtOekxweDc2Vzl0VGRDWFlmeUpPX1FVMGgtMkVGOF9yRVgwb2o4NFRBV2dH?oc=5",
+          "traffic": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Qck1wXzUwc1BpQ21nM2FQTmZQVE5fM1A5M1k1b0FNM0ROZXotVGFCbGdGNVZURVpNWFVjYzN2MWJYZUNUSzN2Q2xqWlBNOFA2M2Q3R0NGZ3Y3N3PSAWBBVV95cUxNamNXV1BCZ1M1VWppUzF1empTcFo3U2NaSld0aEpicVBnVU9DR1ZZZGxENk5QdTZhUVJadlVWYWxZcDF0bFdPSDF5RmFvMk9yU0QzSklGOFp2eFRtSUFzc1c?oc=5",
+          "news": []
+        },
+        {
+          "rank": 10,
+          "keyword": "\"공무원도 정년 65세로 올려달라\"…공노총 입법 촉구 나섰다",
+          "change": "new",
+          "traffic": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mNjQ4bm1TbjBtWTVsaDVoS1ZhLVZLTF9BTmExblBwZHBuSmNMSlNRT01CUWUteTA3bUdEOFZqNzZXWVplV0p6SUtqdzV1Qk51YjN4OFdzVVFuUQ?oc=5",
           "news": []
         },
         {
           "rank": 11,
+          "keyword": "루비오, 우크라이나 전쟁 장기화 속 확전 위험 경고",
+          "change": "new",
+          "traffic": "VOA 한국어 홈페이지",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpdVkzU3BPdTR5dFRTb25IeFRwNWtlZDZ5aEU3T2pyaXlJcHd6TDc0MnpmdW1wTXRlX00zX01wTGdOVDFpY0pTaUhKSVJSVVhNRC10X2QtQVJSQXRBNTJJQ0VVaU3SAWdBVV95cUxQQ2FUTlJYMmdTSFZVMHA3NTZwN0lXRzBPWDB0dlB5Y2FwYmhtZ1N3YU1Kanl1UWxHeTB3WXBpV1Q4dXp6MXczR0psUWJiZUlsc0ZLOTlINTkxdnRic0gxLXFBUTRyc3ZR?oc=5",
+          "news": []
+        },
+        {
+          "rank": 12,
           "keyword": "'키이우 떠나라'…러, 우크라 주재 외교관들에 거듭 철수 촉구(종합)",
           "change": "new",
           "traffic": "연합뉴스",
@@ -943,7 +951,7 @@
           "news": []
         },
         {
-          "rank": 12,
+          "rank": 13,
           "keyword": "네타냐후 실각 임박…트럼프마저 “난 아이젠코트와 생각 같아”",
           "change": "new",
           "traffic": "경향신문",
@@ -951,7 +959,7 @@
           "news": []
         },
         {
-          "rank": 13,
+          "rank": 14,
           "keyword": "北 경제통 김덕훈 일행은 러시아로… 투트랙 밀착",
           "change": "new",
           "traffic": "동아일보",
@@ -959,19 +967,11 @@
           "news": []
         },
         {
-          "rank": 14,
-          "keyword": "美국무 \"트럼프, 북미회담 간절히 원하진 않아\"",
-          "change": "new",
-          "traffic": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5TWHpFLUxNYmRYUllndXMyb1V4aGE1SVJmNjc2TWFDVXNleXRFWDJmbnh3dDRZcTF4SERaUGJiY2wyLUE4Z0hUbXVqeGtnaDRpNGVBdUVRSENaSVFLOFhZVUNoems1RFk?oc=5",
-          "news": []
-        },
-        {
           "rank": 15,
-          "keyword": "거래금지 명단 올리고도 1조원대 AI칩 공급 정황…불륜 상대와 별도 회동 추진한 젠슨 황, 해명 도마 위",
+          "keyword": "[뉴욕증시-1보] 엔비디아에 발목 잡힌 AI株…3대 지수 혼조 마감",
           "change": "new",
-          "traffic": "JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE83d3dMa1Rpak1KOVFsbjJ2SThNSVBkVU1GZ3doRGNsdW9ma3pLdmFoVm1jMFhjOThoaFljbWV1MnNrT2s4LVh3NzFyd2hCcEphdG1aSg?oc=5",
+          "traffic": "연합인포맥스",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56RDJhNFZvb2lXZkJKZmdlU18yelpsTHpYblktTHN0SkE4Zlkwd3lfa2VKS2JRVzhTX2d5Y1V1NDRGSlZ0NGNkT2I5YUNWNzFRYUltcnYxSHJMU3puU3hScUJPWU9uSDJ6eGlHZ21ac2M?oc=5",
           "news": []
         }
       ]
