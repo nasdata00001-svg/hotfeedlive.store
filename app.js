@@ -81,10 +81,12 @@ function getLikesMap() {
 }
 
 // Initialize
+let pendingScrollPlatform = '';
+
 document.addEventListener('DOMContentLoaded', () => {
   const urlParams = new URLSearchParams(window.location.search);
   const initialQuery = (urlParams.get('q') || '').trim();
-  const targetPlatform = (urlParams.get('platform') || '').trim();
+  pendingScrollPlatform = (urlParams.get('platform') || '').trim();
 
   if (initialQuery) {
     searchInput.value = initialQuery;
@@ -93,19 +95,18 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   setupAlertSystem();
-
-  if (window.INITIAL_TRENDS) {
-    applyTrendData(window.INITIAL_TRENDS);
-  }
-  fetchTrends();
   startCountdown();
   setupEventListeners();
 
-  if (targetPlatform) {
-    const cardEl = document.getElementById(`platform-${targetPlatform}`);
-    if (cardEl) {
-      cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
+  if (window.location.protocol === 'file:') {
+    const s = document.createElement('script');
+    s.src = 'trends_data.js';
+    s.onload = () => {
+      if (window.INITIAL_TRENDS) applyTrendData(window.INITIAL_TRENDS);
+    };
+    document.head.appendChild(s);
+  } else {
+    fetchTrends(false);
   }
 });
 
@@ -232,6 +233,42 @@ function getActiveGoogTransLang() {
   return parts.length >= 3 && parts[2] ? parts[2] : 'ko';
 }
 
+let googleTranslateLoadPromise = null;
+
+function loadGoogleTranslate() {
+  if (document.querySelector('.goog-te-combo')) {
+    return Promise.resolve(true);
+  }
+  if (googleTranslateLoadPromise) {
+    return googleTranslateLoadPromise;
+  }
+
+  googleTranslateLoadPromise = new Promise((resolve) => {
+    const waitForCombo = (tries = 0) => {
+      if (document.querySelector('.goog-te-combo')) {
+        resolve(true);
+        return;
+      }
+      if (tries > 80) {
+        resolve(false);
+        return;
+      }
+      setTimeout(() => waitForCombo(tries + 1), 50);
+    };
+
+    const existing = document.querySelector('script[src*="translate_a/element.js"]');
+    if (!existing) {
+      const s = document.createElement('script');
+      s.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      s.async = true;
+      s.onerror = () => resolve(false);
+      document.head.appendChild(s);
+    }
+    waitForCombo();
+  });
+  return googleTranslateLoadPromise;
+}
+
 function setupTranslation() {
   const langBtn = document.getElementById('langBtn');
   const langDropdown = document.getElementById('langDropdown');
@@ -248,6 +285,7 @@ function setupTranslation() {
 
   langBtn.addEventListener('click', (e) => {
     e.stopPropagation();
+    loadGoogleTranslate();
     setExpanded(!langDropdown.classList.contains('open'));
   });
 
@@ -257,8 +295,11 @@ function setupTranslation() {
     }
   });
 
-  // Restore active state from cookie if already translated
+  // Restore active state and lazy-load Google Translate only when non-Korean is active
   const activeLang = getActiveGoogTransLang();
+  if (activeLang !== 'ko') {
+    loadGoogleTranslate();
+  }
   const activeOption = Array.from(options).find((o) => o.dataset.lang === activeLang);
   if (activeOption) {
     options.forEach((o) => o.classList.remove('active'));
@@ -367,7 +408,15 @@ function translatePageTo(langCode) {
     googleSelect.value = langCode;
     googleSelect.dispatchEvent(new Event('change'));
   } else {
-    window.location.reload();
+    loadGoogleTranslate().then((ready) => {
+      const sel = document.querySelector('.goog-te-combo');
+      if (ready && sel) {
+        sel.value = langCode;
+        sel.dispatchEvent(new Event('change'));
+      } else {
+        window.location.reload();
+      }
+    });
   }
 }
 
@@ -434,7 +483,7 @@ function updateTimerDisplay() {
   timerDisplay.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
 
-async function fetchTrends() {
+async function fetchTrends(forceBypass = false) {
   try {
     let res = null;
     if (IS_LOCAL_SERVER) {
@@ -447,7 +496,8 @@ async function fetchTrends() {
     }
 
     if (!res) {
-      res = await fetch(`trends.json?t=${Date.now()}`, { cache: 'no-store' });
+      const url = forceBypass ? `trends.json?t=${Date.now()}` : 'trends.json';
+      res = await fetch(url, forceBypass ? { cache: 'no-store' } : { cache: 'no-cache' });
     }
 
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -486,6 +536,14 @@ function applyTrendData(data) {
   updateTimerDisplay();
   renderUI();
   checkKeywordAlerts(data);
+
+  if (pendingScrollPlatform) {
+    const cardEl = document.getElementById(`platform-${pendingScrollPlatform}`);
+    if (cardEl) {
+      cardEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      pendingScrollPlatform = '';
+    }
+  }
 }
 
 function setupAlertSystem() {
@@ -670,7 +728,7 @@ async function triggerRefresh() {
     if (IS_LOCAL_SERVER) {
       await fetch('/api/refresh', { method: 'POST' }).catch(() => {});
     }
-    const ok = await fetchTrends();
+    const ok = await fetchTrends(true);
     if (!ok) {
       trackEvent('refresh_trends', { status: 'error' });
       showToast('⚠️ 서버 연결 상태를 확인해 주세요.', '⚠️');

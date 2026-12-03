@@ -625,7 +625,7 @@ def save_archive(data, out_dir):
 
     archive_path = os.path.join(archive_dir, f"{hour_str}.json")
     with open(archive_path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False)
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
     # Update master index
     archives_root = os.path.join(out_dir, "archives")
@@ -638,7 +638,7 @@ def save_archive(data, out_dir):
         if hours:
             index[d] = hours
     with open(os.path.join(archives_root, "index.json"), "w", encoding="utf-8") as f:
-        json.dump(index, f, ensure_ascii=False)
+        json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
 
     print(f"[OK] Archived {date_str}/{hour_str}.json ({len(index)} days total)")
 
@@ -952,10 +952,10 @@ def save_trends(data, out_dir=None):
         return False
 
     with open(out_path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
 
     with open(js_path, "w", encoding="utf-8") as f:
-        f.write("window.INITIAL_TRENDS = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n")
+        f.write("window.INITIAL_TRENDS=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n")
 
     lastmod = data.get("updated_at_iso") or datetime.datetime.now(KST).isoformat(timespec="seconds")
     save_archive(data, out_dir)
