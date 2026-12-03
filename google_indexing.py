@@ -182,7 +182,11 @@ def submit_urls(sa_source, urls):
 
     print(f"[OK] Submitted {success}/{len(urls)} URLs to Google Indexing API")
     if len(urls) > 0 and success == 0:
-        raise RuntimeError("All Google Indexing API URL submissions failed.")
+        print(
+            "[WARN] Google Indexing API rejected all URLs (Search Console Owner permission required). "
+            "Continuing without failing the workflow; sitemap.xml remains active.",
+            file=sys.stderr,
+        )
     return success
 
 
