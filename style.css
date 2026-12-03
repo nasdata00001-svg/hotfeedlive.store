@@ -1047,6 +1047,44 @@ body {
   color: var(--text-main);
 }
 
+.briefing-summary a {
+  color: var(--accent-primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.briefing-summary a:hover {
+  text-decoration: underline;
+}
+
+.briefing-highlights {
+  list-style: none;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.briefing-highlights li {
+  font-size: 13px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.briefing-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-main);
+  background: var(--bg-subtle);
+  padding: 2px 7px;
+  border-radius: 6px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
 .faq-list {
   display: flex;
   flex-direction: column;

@@ -763,6 +763,24 @@ def generate_og_image(data, out_dir):
                 os.unlink(tmp_html)
 
 
+def _extract_hot_headlines(data):
+    """Extract real-time breaking news, ranking news, and community hot topics."""
+    platforms = data.get("platforms", {})
+    picks = []
+    sources = [
+        ("google_news", "⚡ 속보", 2),
+        ("naver_news", "📰 화제 뉴스", 2),
+        ("community", "💬 커뮤니티 핫이슈", 2),
+    ]
+    for pkey, badge, limit in sources:
+        pinfo = platforms.get(pkey, {})
+        for it in (pinfo.get("items") or [])[:limit]:
+            kw = (it.get("keyword") or "").strip()
+            if kw:
+                picks.append({"badge": badge, "title": kw, "url": it.get("url") or "/"})
+    return picks
+
+
 def write_llms_txt(data, out_dir):
     """Write llms.txt summary for AI search engines (Naver AI Briefing, ChatGPT, Perplexity)."""
     llms_path = os.path.join(out_dir, "llms.txt")
@@ -770,12 +788,16 @@ def write_llms_txt(data, out_dir):
     lines = [
         "# HOTFEED LIVE (hotfeedlive.store)",
         "",
-        "> 대한민국 주요 포털·SNS·커뮤니티의 실시간 검색어 및 핫토픽을 매시간 자동 집계하는 트렌드 허브.",
+        "> 대한민국 주요 포털·SNS·커뮤니티의 실시간 검색어·화제 뉴스·이슈를 매시간 자동 집계하는 트렌드 허브.",
         "",
         f"## 최신 업데이트: {updated} KST",
         "",
-        "## 플랫폼별 실시간 주요 키워드",
+        "## 지금 가장 뜨거운 속보 & 커뮤니티 핫이슈",
     ]
+    for h in _extract_hot_headlines(data):
+        lines.append(f"- [{h['badge']}] {h['title']}")
+
+    lines.extend(["", "## 플랫폼별 실시간 주요 키워드"])
     for key, pinfo in data.get("platforms", {}).items():
         if key == "all" or not isinstance(pinfo, dict):
             continue
@@ -796,7 +818,7 @@ def write_llms_txt(data, out_dir):
 
 
 def update_index_seo_blocks(data, out_dir):
-    """Inject latest static summary and ItemList JSON-LD into index.html for crawlers."""
+    """Inject latest static summary, hot news highlights, meta descriptions, and ItemList JSON-LD."""
     index_path = os.path.join(out_dir, "index.html")
     if not os.path.exists(index_path):
         return
@@ -822,16 +844,53 @@ def update_index_seo_blocks(data, out_dir):
         if len(top_kws) >= 10:
             break
 
+    hot_headlines = _extract_hot_headlines(data)
     updated = data.get("updated_at", "")
+
     if top_kws:
+        top1 = top_kws[0]
+        headline_snippets = [h["title"] for h in hot_headlines[:2]]
+        snippet_text = " | ".join(headline_snippets) if headline_snippets else ", ".join(top_kws[:4])
+        dynamic_desc = f"[실검 1위: {top1}] {snippet_text} — X·네이버·구글·네이트·커뮤니티 실시간 핫이슈 1시간마다 자동 집계"
+        desc_escaped = html.escape(dynamic_desc[:160], quote=True)
+
+        content = re.sub(
+            r'<meta name="description" content="[^"]*">',
+            f'<meta name="description" content="{desc_escaped}">',
+            content,
+            count=1,
+        )
+        content = re.sub(
+            r'<meta property="og:description" content="[^"]*">',
+            f'<meta property="og:description" content="{desc_escaped}">',
+            content,
+            count=1,
+        )
+        content = re.sub(
+            r'<meta name="twitter:description" content="[^"]*">',
+            f'<meta name="twitter:description" content="{desc_escaped}">',
+            content,
+            count=1,
+        )
+
         kw_links = ", ".join(
             f'<a href="/topic.html?k={urllib.parse.quote(kw)}">{_xml_escape(kw)}</a>'
             for kw in top_kws[:10]
         )
+        highlights_html = ""
+        if hot_headlines:
+            li_items = "".join(
+                f'<li><span class="briefing-badge">{_xml_escape(h["badge"])}</span> '
+                f'<a href="/topic.html?k={urllib.parse.quote(h["title"][:40])}">{_xml_escape(h["title"])}</a></li>'
+                for h in hot_headlines
+            )
+            highlights_html = f'<ul class="briefing-highlights">{li_items}</ul>'
+
         summary_block = (
             "<!-- AI_BRIEFING_SUMMARY_START -->\n"
             '      <article class="briefing-summary">\n'
-            f"        <p><strong>{ _xml_escape(updated) } KST 기준 대한민국 실시간 주요 화제 키워드 TOP 10</strong>은 {kw_links} 입니다.</p>\n"
+            f"        <p><strong>🔥 {_xml_escape(updated)} KST 지금 가장 뜨거운 이슈 TOP 10</strong>: {kw_links}</p>\n"
+            f"        {highlights_html}\n"
             "      </article>\n"
             "      <!-- AI_BRIEFING_SUMMARY_END -->"
         )
