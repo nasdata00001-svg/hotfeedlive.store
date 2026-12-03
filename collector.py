@@ -763,6 +763,119 @@ def generate_og_image(data, out_dir):
                 os.unlink(tmp_html)
 
 
+def write_llms_txt(data, out_dir):
+    """Write llms.txt summary for AI search engines (Naver AI Briefing, ChatGPT, Perplexity)."""
+    llms_path = os.path.join(out_dir, "llms.txt")
+    updated = data.get("updated_at", "")
+    lines = [
+        "# HOTFEED LIVE (hotfeedlive.store)",
+        "",
+        "> 대한민국 주요 포털·SNS·커뮤니티의 실시간 검색어 및 핫토픽을 매시간 자동 집계하는 트렌드 허브.",
+        "",
+        f"## 최신 업데이트: {updated} KST",
+        "",
+        "## 플랫폼별 실시간 주요 키워드",
+    ]
+    for key, pinfo in data.get("platforms", {}).items():
+        if key == "all" or not isinstance(pinfo, dict):
+            continue
+        items = [it.get("keyword", "") for it in (pinfo.get("items") or [])[:5] if it.get("keyword")]
+        if items:
+            lines.append(f"- {pinfo.get('name', key)}: {', '.join(items)}")
+
+    lines.extend([
+        "",
+        "## 주요 페이지",
+        "- 실시간 통합 대시보드: https://hotfeedlive.store/",
+        "- 일별·시간별 검색어 아카이브: https://hotfeedlive.store/archive.html",
+        "- RSS 2.0 피드: https://hotfeedlive.store/rss.xml",
+        "- XML 사이트맵: https://hotfeedlive.store/sitemap.xml",
+    ])
+    with open(llms_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+
+
+def update_index_seo_blocks(data, out_dir):
+    """Inject latest static summary and ItemList JSON-LD into index.html for crawlers."""
+    index_path = os.path.join(out_dir, "index.html")
+    if not os.path.exists(index_path):
+        return
+
+    with open(index_path, "r", encoding="utf-8") as f:
+        content = f.read()
+
+    all_items = data.get("platforms", {}).get("all", {}).get("items", [])
+    if not all_items:
+        all_items = []
+        for key, pinfo in data.get("platforms", {}).items():
+            if key == "all" or not isinstance(pinfo, dict):
+                continue
+            all_items.extend((pinfo.get("items") or [])[:2])
+
+    top_kws = []
+    seen = set()
+    for it in all_items:
+        kw = (it.get("keyword") or "").strip()
+        if kw and kw not in seen:
+            seen.add(kw)
+            top_kws.append(kw)
+        if len(top_kws) >= 10:
+            break
+
+    updated = data.get("updated_at", "")
+    if top_kws:
+        kw_links = ", ".join(
+            f'<a href="/topic.html?k={urllib.parse.quote(kw)}">{_xml_escape(kw)}</a>'
+            for kw in top_kws[:10]
+        )
+        summary_block = (
+            "<!-- AI_BRIEFING_SUMMARY_START -->\n"
+            '      <article class="briefing-summary">\n'
+            f"        <p><strong>{ _xml_escape(updated) } KST 기준 대한민국 실시간 주요 화제 키워드 TOP 10</strong>은 {kw_links} 입니다.</p>\n"
+            "      </article>\n"
+            "      <!-- AI_BRIEFING_SUMMARY_END -->"
+        )
+        content = re.sub(
+            r"<!-- AI_BRIEFING_SUMMARY_START -->.*?<!-- AI_BRIEFING_SUMMARY_END -->",
+            summary_block,
+            content,
+            flags=re.S,
+        )
+
+        item_list = {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": f"대한민국 실시간 핫검색어 TOP {len(top_kws)} ({updated} KST)",
+            "itemListOrder": "https://schema.org/ItemListOrderAscending",
+            "numberOfItems": len(top_kws),
+            "itemListElement": [
+                {
+                    "@type": "ListItem",
+                    "position": idx,
+                    "name": kw,
+                    "url": f"https://hotfeedlive.store/topic.html?k={urllib.parse.quote(kw)}",
+                }
+                for idx, kw in enumerate(top_kws, 1)
+            ],
+        }
+        ld_block = (
+            "<!-- JSONLD_ITEMLIST_START -->\n"
+            '  <script type="application/ld+json">\n'
+            + json.dumps(item_list, ensure_ascii=False, indent=2)
+            + "\n  </script>\n"
+            "  <!-- JSONLD_ITEMLIST_END -->"
+        )
+        content = re.sub(
+            r"<!-- JSONLD_ITEMLIST_START -->.*?<!-- JSONLD_ITEMLIST_END -->",
+            ld_block,
+            content,
+            flags=re.S,
+        )
+
+    with open(index_path, "w", encoding="utf-8") as f:
+        f.write(content)
+
+
 def save_trends(data, out_dir=None):
     if out_dir is None:
         out_dir = os.path.dirname(os.path.abspath(__file__))
@@ -789,6 +902,8 @@ def save_trends(data, out_dir=None):
     save_archive(data, out_dir)
     write_sitemap(out_dir, lastmod, data)
     write_rss(data, out_dir)
+    write_llms_txt(data, out_dir)
+    update_index_seo_blocks(data, out_dir)
     generate_og_image(data, out_dir)
 
     print(f"[OK] Saved {total_items} trends to {out_path} and {js_path}")
