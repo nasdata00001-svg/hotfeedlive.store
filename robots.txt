@@ -1,4 +1,9 @@
+# Search Engines (Korea & Global)
 User-agent: Yeti
+Allow: /
+Disallow: /api/
+
+User-agent: NaverBot
 Allow: /
 Disallow: /api/
 
@@ -18,10 +23,43 @@ User-agent: Googlebot
 Allow: /
 Disallow: /api/
 
+User-agent: Googlebot-Image
+Allow: /
+
 User-agent: bingbot
 Allow: /
 Disallow: /api/
 
+# AI Search & Briefing Crawlers
+User-agent: Google-Extended
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /api/
+
+# Default
 User-agent: *
 Allow: /
 Disallow: /api/
