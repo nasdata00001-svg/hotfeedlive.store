@@ -791,17 +791,23 @@ async function openMediaPreviewModal({ keyword, platform, rank, url }) {
   const ctx = findTrendItemContext(platform, keyword);
   const pLabel = ctx ? ctx.platformName : platform;
   badgeEl.textContent = rank ? `${pLabel} · ${rank}위` : pLabel;
+
+  const safeTargetUrl = safeUrl(url);
+  const safeHref = escapeHtml(safeTargetUrl);
   titleEl.textContent = keyword;
+  titleEl.href = safeTargetUrl;
+  titleEl.title = `"${keyword}" 원본 링크로 바로가기`;
   bodyEl.innerHTML = '<div style="text-align:center;padding:32px;color:var(--text-muted);font-size:13.5px;">🎬 로그인 없이 볼 수 있는 임베드 영상·이미지를 불러오고 있습니다...</div>';
 
-  const safeHref = escapeHtml(safeUrl(url));
+  const shortTitle = keyword.length > 18 ? `${keyword.slice(0, 18)}...` : keyword;
+  const goBtnLabel = escapeHtml(`"${shortTitle}" 내용으로 바로가기 ↗`);
   const topicHref = `topic.html?k=${encodeURIComponent(keyword)}`;
   const googleXSearch = `https://www.google.com/search?q=${encodeURIComponent(`site:x.com "${keyword}"`)}`;
   const naverImgSearch = `https://search.naver.com/search.naver?where=image&query=${encodeURIComponent(keyword)}`;
   const ytSearchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(keyword)}`;
 
   footerEl.innerHTML = `
-    <a href="${safeHref}" target="_blank" rel="noopener noreferrer" class="modal-cta primary">원문 바로 열기 ↗</a>
+    <a href="${safeHref}" target="_blank" rel="noopener noreferrer" class="modal-cta primary" title="${escapeHtml(keyword)}">${goBtnLabel}</a>
     ${platform === 'twitter' ? `<a href="${googleXSearch}" target="_blank" rel="noopener noreferrer" class="modal-cta">🔍 X 글 구글 검색(비로그인)</a>` : ''}
     <a href="${naverImgSearch}" target="_blank" rel="noopener noreferrer" class="modal-cta">🖼️ 이미지 더보기</a>
     <a href="${ytSearchUrl}" target="_blank" rel="noopener noreferrer" class="modal-cta">▶ 유튜브 검색</a>

@@ -1188,6 +1188,22 @@ body {
   white-space: nowrap;
 }
 
+.media-modal-title-link {
+  color: inherit;
+  text-decoration: none;
+  display: inline-block;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+
+.media-modal-title-link:hover {
+  color: var(--accent-primary);
+  text-decoration: underline;
+}
+
 .media-modal-close {
   width: 32px;
   height: 32px;
