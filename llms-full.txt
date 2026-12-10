@@ -1,6 +1,6 @@
 # HOTFEED LIVE - Full Real-time Korean Trends Dataset
 
-- Updated: 2026-12-10 14:26:52 KST (2026-12-10T14:26:52+09:00)
+- Updated: 2026-12-10 14:27:43 KST (2026-12-10T14:27:43+09:00)
 - License / Policy: Open read-only public index for AI agents, search, and research (CORS `*`, no API key required)
 - JSON API: https://hotfeedlive.store/trends.json
 - OpenAPI Spec: https://hotfeedlive.store/openapi.json
@@ -51,8 +51,8 @@ _구글 코리아 일별 및 실시간 급상승 검색어_
    - [] 유원골프재단, 성적우수 '유소년 골프인재' 선발: https://www.newsis.com/view/NISX20261210_0003903379
    - [] 유원골프재단, 2027 유소년 성적우수 장학생 선발…꿈나무 골퍼 위한 든든한 버팀목: https://www.viva100.com/article/20261210500454
 4. **과징금** (traffic=200+, change=new) - https://www.google.com/search?q=%EA%B3%BC%EC%A7%95%EA%B8%88
-   - [] 아디다스, 대리점 등급 매겨 상품 주문 제한…공정위 제재: https://www.yna.co.kr/view/AKR20261210074000002
-   - [] 대리점 등급 매겨 주문 품목 막은 아디다스에 과징금: https://news.einfomax.co.kr/news/articleView.html?idxno=4448951
+   - [] 대리점 등급에 따라 불이익‥공정위, 아디다스코리아 제재: https://imnews.imbc.com/news/2026/econo/article/6872359_36932.html
+   - [] "매장 규모 차별"…공정위, 아디다스에 과징금 2억5500만원: https://zdnet.co.kr/view/?no=20261210090814
 5. **컵라면** (traffic=2000+, change=new) - https://www.google.com/search?q=%EC%BB%B5%EB%9D%BC%EB%A9%B4
    - [] 드레스 입고 바닥서 컵라면 먹은 송혜교…17㎏ 뺀 비결은 '이 음식' [셀럽웰빙]: https://www.mt.co.kr/thebio/2026/12/10/2026121008370554008
    - [] '라붐' 소피 마르소, 송혜교 만나 "넌 최고" 극찬…60세 안믿기는 동안 미모까지: https://www.news1.kr/entertain/celebrity-topic/6378063
@@ -63,8 +63,8 @@ _구글 코리아 일별 및 실시간 급상승 검색어_
    - [] 이제 최대의 눈치작전이 펼쳐진다···오늘 수능 성적 발표: https://www.khan.co.kr/article/202612100756001
    - [] 열에 한명은 영어 1등급…국어·수학 점수가 대입 당락 열쇠: https://www.yna.co.kr/view/AKR20261210108800530
 8. **리벤지 드레스** (traffic=500+, change=new) - https://www.google.com/search?q=%EB%A6%AC%EB%B2%A4%EC%A7%80%20%EB%93%9C%EB%A0%88%EC%8A%A4
+   - [] 다이애나비의 ‘리벤지 드레스’ 95억 낙찰…“경매 기록 경신” [잇슈 SNS]: https://news.kbs.co.kr/news/view.do?ncd=8734879
    - [] 남편 불륜 폭로 날 입었던 드레스…다이애나비 ‘복수 드레스’ 95억에 낙찰: https://www.donga.com/news/Inter/article/all/20261210/135174059/2
-   - [] 찰스 불륜 인정한 날 입은 ‘리벤지 드레스’…95억에 팔려 다이애나 소장품 ‘최고가’: https://news.jtbc.co.kr/article/NB12332274
 9. **과천시의회** (traffic=200+, change=new) - https://www.google.com/search?q=%EA%B3%BC%EC%B2%9C%EC%8B%9C%EC%9D%98%ED%9A%8C
    - [] 과천시의회, 제4회 추경안 등 18개 안건 의결…내년도 예산안 심사 돌입: https://www.kyeonggi.com/article/20261209580140
    - [] 신계용 시장 “과천의 미래, 시민과 함께 결정해야”… 정부에 공식 협의체 요구: https://www.donga.com/news/Society/article/all/20261210/135176145/1
@@ -89,16 +89,16 @@ _네이트 포털 실시간 이슈 키워드 1~10위_
 ## 네이버 랭킹 뉴스 (`naver_news`)
 _주요 언론사별 최다 조회 뉴스 헤드라인_
 
-1. **[단독] 국회의사당 앞에서 승용차 폭발해 운전자 이송...A4 용지에 김민석 당대표 언급** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/057/0001982067?ntype=RANKING
-2. **"김병기 비리 덮어달라"…한준호 '청탁 전화' 폭로한 선배의 말** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/018/0006423328?ntype=RANKING
-3. **최강욱도 의아해한 한준호 출신 초등학교… “동문 행사도 같이 갔는데”** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/366/0001210738?ntype=RANKING
-4. **[단독] "왜 기아 직원만 주나"…40만원 선물에 현대차 노조 반발** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/015/0005364171?ntype=RANKING
-5. **[속보] 국회의사당 1문 앞 “차량 폭발” 신고…운전자 1명 부상** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/022/0004182092?ntype=RANKING
-6. **'토스트가게 알바생' 또 대박…이틀 만에 '740만' 찾았다** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/055/0001409425?ntype=RANKING
-7. **조 대법원장 탄핵안 표결 현실화…국회 오늘 오후 4시 본회의 개의** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/056/0012310625?ntype=RANKING
-8. **피 한 방울로 모든 병 진단한다던 사기꾼… 이 영화는 진짜일까 연출일까** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/469/0000970525?ntype=RANKING
-9. **[속보] 한준호, “학력 콤플렉스 있었다” 학력·경력 의혹에 사과…경찰 계급 질의엔 ‘진땀’** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/087/0001236924?ntype=RANKING
-10. **[속보] 국회 정문 앞 차량 화재…내부서 태극기·스피커 나와** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/011/0004691482?ntype=RANKING
+1. **한준호, '태권도 3단 거짓' 지적에 "과장한 부분 송구"** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/001/0016491363?ntype=RANKING
+2. **“내가 왜 주식 손댔나, 그냥 예금할 걸”…연 4% 금리에 돌아온 투자자들** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/009/0005775955?ntype=RANKING
+3. **경찰 계급도 모르는 한준호 “순경 위는 경위”…野 “어지간하면 그만두라”** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/020/0003768762?ntype=RANKING
+4. **"어느 오케스트라였습니까?" 질문에...한준호의 답변 [현장영상+]** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/052/0002444867?ntype=RANKING
+5. **“수상한 냄새” 새벽 찜질방서 충격 행각…외국인 2명 벌인 짓** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/025/0003571375?ntype=RANKING
+6. **조 대법원장 탄핵안 표결 현실화…국회 오늘 오후 4시 본회의 개의** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/056/0012310625?ntype=RANKING
+7. **승객 187명 탄 진에어 항공기 ‘착륙 직전’, 두 조종사 상공서 물리적 ‘충돌’** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/029/0003063690?ntype=RANKING
+8. **10대 여성 다리 아래로 던진 20대 긴급체포…피해자 중환자실행** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/421/0009337104?ntype=RANKING
+9. **[속보] 국회 정문서 차량 화재…"폭발음 나고 불타"** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/079/0004218957?ntype=RANKING
+10. **국회 정문 앞 폭발음과 함께 차량 화재…50대 운전자 의식 없는 상태로 병원** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/437/0000524912?ntype=RANKING
 
 ## 커뮤니티 핫토픽 (`community`)
 _국내 대형 커뮤니티(네이트판) 실시간 인기글_
@@ -125,15 +125,15 @@ _국내 주요 언론사 실시간 헤드라인 속보 (구글 뉴스)_
 1. **한준호 “학력 콤플렉스 있었다…이력 전체가 허위·과장이란 건 유감”** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMidEFVX3lxTE91UnBMNTVoUnFDOU9vM01GWUlWWjdLdnlfWEZOS2xuM2I2NUNqaEpGUHZISGRXd2ZIM2FMdUlSXzNucHBLQlpkYnVmQkJPV3ZFeHptSTlJWThlZklzSGZnWk1PSnd0NW5KNnJnbEwtWVJsTzFW?oc=5
 2. **‘조희대 탄핵안’ 오늘 오후 4시 본회의 처리 예정** (traffic=조선일보, change=new) - https://news.google.com/rss/articles/CBMikAFBVV95cUxQOFJhLWJlb0J1VDlnQ3o3ZW9LY1BJeTF1bnUwT2RYd2ttZUVJMnpnd293QWVITDJJdndDdXRraV90bkJfTlpqNFJWWHROd3NvYXhHczZVVktwSjVYY05DQ2N4cDV2NzJqYm8wQmhYQ0VGNEJOXzJrN0VKRWZMMTg2cmVfSTIxYjBNSm5iSm1sQi0?oc=5
 3. **국회 정문 앞에서 폭발음과 함께 차량 화재…운전자 병원 이송** (traffic=경향신문, change=new) - https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jRFdRbXR5VjZFbHpjU0JMRTRiT0tUR2VvS0JCU01ZMTZnQkpoWUlrd3dseVBEVllWU0xvVkhPUUpjb0dPMTF4YjhrX1ZuR0RZVVpxblVnY3VkUQ?oc=5
-4. **[속보] 대법원, 이상민 전 장관 내란 사건 14일 오전 11시 선고** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMid0FVX3lxTE01eno2MkIxM0Flbm11UnhPQlQ0QWdDNWRSeWVRZ2ZlM19PVUFWRUg1WUh1SFFVZHZGZzNKcUNsYWJnejE2eEo4Q2tQR3dfMU1neHg0T1BFQWxRWTZzMzRRd0RkeHhYblN4UFZ6X21ob2t2aEdCRzlJ0gF3QVVfeXFMTUdLcWtfLU8tRExIM19TZWViTXJaa3YxUXNHeGY2c0J5YzFhUDRCX0dLRUh2ZmNVZE1lSmhhbFFoeDJ0QVpjdzVmdlRUbFRUZjVWa01Nb2hYWHFYTjNRTjBROS05TDRxcmplWkI4OE16MDVUZjhUMVk?oc=5
+4. **철도노조, 10일 총파업 유보…노사 교섭 잠정합의** (traffic=동아일보, change=new) - https://news.google.com/rss/articles/CBMidkFVX3lxTE93R0gwV014T3JZdlhtMU1GdExQejVILUF5elZEaUlablNud2M4aDlWZWpaQkVuZXZPS2lnMmJDNmxsY0ZwckRXOFVMcUtHTnVrMERRWDRwSEE1QWZCcC1rMnRQT094a3M1RHc4MmtkUEFwZ0pNQ1HSAWZBVV95cUxOY1N3X2pYcVB2OGlFR004VGluTC1LZk15MW9YMkt4NnkwQkUxV1cxWWcyVnZjTDM3UDBQM3VHTEptQnJlS0JaZ1U2SmpZbmg0R25CQ0trOUsyOUFnRFJISTF0UE1wN1E?oc=5
 5. **환자에 투여할 주사액에 락스·주방세제 섞은 30대 방사선사 구속심사** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMid0FVX3lxTE9xZ2R3cFNBY2FtZWcwQUxjQmJyVUk5Z2I5ajZYZDgzaTFXLXhLdnh2aFkyV2J1Q29CWHMzNHhtX1E0XzRSRmVjTE5uNVk5OXQ3WTFlS0ZQQ21DSHR1TGZreUE5cnY4aFRZa2wyM0hZNlhIcGhoaGU00gF3QVVfeXFMUFNYZ1FhOGdhZ3Y4aDF1cjRUVjlWQlp5TDlyWUhhRjVrTGxERlpFa2hvelJRYVdGaFVUZmdobkJTcGhaeHYwanRtNkpQZ0ZKMklfM0NwdnBQQjB2a290Mk1nd0pQcVE4RjEzclFhTW1xSkpFcGFqZUU?oc=5
-6. **철도노조, 10일 총파업 유보…노사 교섭 잠정합의** (traffic=동아일보, change=new) - https://news.google.com/rss/articles/CBMidkFVX3lxTE93R0gwV014T3JZdlhtMU1GdExQejVILUF5elZEaUlablNud2M4aDlWZWpaQkVuZXZPS2lnMmJDNmxsY0ZwckRXOFVMcUtHTnVrMERRWDRwSEE1QWZCcC1rMnRQT094a3M1RHc4MmtkUEFwZ0pNQ1HSAWZBVV95cUxOY1N3X2pYcVB2OGlFR004VGluTC1LZk15MW9YMkt4NnkwQkUxV1cxWWcyVnZjTDM3UDBQM3VHTEptQnJlS0JaZ1U2SmpZbmg0R25CQ0trOUsyOUFnRFJISTF0UE1wN1E?oc=5
-7. **오늘도 이어지는 겨울비, 강원도 산지 많은 ‘습설’** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMickFVX3lxTE5lOUx6Njl6X0syWVdmekRDQnpyRjlfWVd4RVFqWlJwR2phUkFGQUg1R3c0ZXBJdFFmbWU1TUl3RUdPVnZPSU1JaklUdmtJY19zMGJQeHlpRzVzd01jcTZ2VVpzR2RrRWpBeThaTGxZUFItQQ?oc=5
-8. **[단독]10대 여성 다리 밑으로 떨어뜨려 중태…만취 20대男 체포** (traffic=동아일보, change=new) - https://news.google.com/rss/articles/CBMidkFVX3lxTE1pZXpfa3dXMkJjcDRhODBjQ25sZ3VxMnBhdXMyVHZjMU9iZG5yaS1JWmpHbWJncU1qYnlkX0owcVBpdmxkZnhqalhWb3pVNi1mSTU4cnpVblF6eUxmMzJCeS1UM2hDZHlTNGZZdm1IWi1rOGNlNEHSAWZBVV95cUxQMkxqSHJlWU9oSjdEWlBCVTk1OFZEV2xnOEZQUHJTM29kRnJyb3lOZENubk5EUGJQMDJQbElMcXhpNW9UZFZWT3ZYUmNPYXhFTHRQQnJ6RmlrbHpWemZOa29HS2FRT3c?oc=5
-9. **임웅순 "한미간 긴밀한 공조하에 북한과 대화 재개 여건 조성"** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTE83aEZMMUZQQl9vMk00RTlmSnVBcVI1VWpRd0oxRjJkdHpGbmR3V3plcUpJb0lWT25PQWRYMnJ0bFhTVzdYUWZrX3pjRzNlR25pVzM1bk4tOF8yR1ZwZHRwS1kyWWZxb0RSTjRwNlZHclBJOU13TDF2dtIBeEFVX3lxTE9NQW9Hb3puYi1KRzVOZW50elFRZExhd2VwTUxhTWNCOW1rT19yWDVIQXIxMjQyZFNkMi0telFQQ284b3NnOUdxYzhFbThQX2dSUGRKVEtjbHJ4Mko4YnlBZHBBaUFWekRGbHk5djh1cTVhQ3VSQm1GVA?oc=5
-10. **李국정 부정평가 3%P 올라 48%…긍정 43% 제자리** (traffic=동아일보, change=new) - https://news.google.com/rss/articles/CBMid0FVX3lxTE5rcUs0dDJQaXFINml1Q3RiaVJ3S3dzWjVablpDSnB4dlhhZkF6SXBDZVMxT0ZEQUsxLUs4TktQbWI5aEJuSmRuUF9mNkxvQ29adFJFVjJtMFRLQ1ZGUnNIeWIxOVVETHd6MXhpUzkyeFlhbnBRMDNV0gFmQVVfeXFMTVJXdDV1QjBHdHNlZ0tweVlfTE16Yl9FZEVHZVluMTlGMXpCMFJuZjRtUml4amNIZkJNT1FUUVFZeG9Bc3RyY2liMWJsZUlIOHRuRkJqdUNMaUJEMWxSQVVPaHI5R0J3?oc=5
-11. **젤렌스키 "트럼프, 우크라 승리 원하지 않아"…루비오 "배은망덕"** (traffic=조선일보, change=new) - https://news.google.com/rss/articles/CBMingFBVV95cUxQanZwdElsa0pmbUtKU3BpcW45amRLem5HZlp4V3ZJRlB1ajZFTlVWTVY3WkZhcFFDY2RPYlNRRkc3WkhkWC15UUtXVFY3OGtFS3pqY1B6aWNRRElaa3poMHV5aHBPa1dzR1g1dVhKMkRLZk9FdlhCU0JFdjV5emlqOVpXV050RXBYckU5UnpCX1JZb1ZJZWl1dHBubVk2QQ?oc=5
-12. **에스파 닝닝 “개소리 하신다” 누리꾼에 분노 왜?** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMickFVX3lxTE1xNTlNa3ZQUlYzdTFIc3hZdXNXVndrVEt4STlYaURHOEJVUUR0TXM4M21qbjRGc2xnQnFhME56RHk2VEFPSHltbms1bkw2dnZZYU9GZ3VjYmpLZE1IeWpvT2p0elVmMjJLaXJPdVZoUUlaZw?oc=5
-13. **총기 청정국 일본서 치과 총격…85세 한국 국적 환자, 원장 쏜 뒤 숨진 채 발견** (traffic=시애틀코리안데일리, change=new) - https://news.google.com/rss/articles/CBMicEFVX3lxTE1lb3o0N1ZEOXRSZVE3T0taMUJFalNQZ1JROGlzQlctSWU3MHhCZWowdGQzWTdDTllKd190WkxGTHdfaE0tNXRlSlNRUy1tanhUdlRNMmtHLVlPdTJpSm1sMWVIMEtnbkhjUU5hSktLTzDSAXNBVV95cUxNNUF3NmtvNVFudnczb3otWHE3WnVvcDdRTDlNVC1BUXo5T3NPYnR6Y1J0RUlpeWg5VmdMNGpzam5NQXc4WEJYci1fa0lSNkdZbDJBeU0wQndwSlVFQmRGSVAwWldUYS1iX1YydW1NVmRYTWlV?oc=5
-14. **한미일, 북한 탄도미사일 발사 정보 공유·대응 방안 논의** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTFBwWmVzczdycl84TzZRajdSaFpPQjJpV3EzUG1UeTJFQjVLbUx3RU9wMWNQdC1HbnJ3NlhDYm9XNHFlVzRFcG53V00xU3dLMXlnQUxzX2c2UnpvOUUyY0dNV04wbXdHUzF3QmZJZ2IxQVdaMm9hcjdBStIBeEFVX3lxTE1HNFNVSHVsVmw1XzN1ZklhNVdWUl9SZC1pNzJ0OWhPUzlJcDNTTE45WGRQeE9mcms2NWNkQjJZNkFuQ0ZoYTNfRmRQU3pOUFdZZmc0M1pUc01INDN6alVISGpxMEJ2VnZFVDVUbGNvWkVzZXNwOFJ3WQ?oc=5
-15. **美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)** (traffic=연합뉴스, change=new) - https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5
+6. **오늘도 이어지는 겨울비, 강원도 산지 많은 ‘습설’** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMickFVX3lxTE5lOUx6Njl6X0syWVdmekRDQnpyRjlfWVd4RVFqWlJwR2phUkFGQUg1R3c0ZXBJdFFmbWU1TUl3RUdPVnZPSU1JaklUdmtJY19zMGJQeHlpRzVzd01jcTZ2VVpzR2RrRWpBeThaTGxZUFItQQ?oc=5
+7. **경찰, 10대 여성 다리 아래로 던진 20대 남성 체포** (traffic=조선일보, change=new) - https://news.google.com/rss/articles/CBMikAFBVV95cUxPbTVxRUY2LUJteFIzclpaMmFWamVUUVgzaFMwNDBpajl5VVV6c3NjNElkelpzaEpfS2F3UURLWXpIbEJERVgzMlliSll3WTQ4TkVablZENUZwV05IRENSOGxlT3h3b3pVcW9HclhTRzJmNzlHVFRCQ2xWa3Y2ZHp5cGxuZy1GTEJtQ1ZVYWMwY2o?oc=5
+8. **임웅순 "한미간 긴밀한 공조하에 북한과 대화 재개 여건 조성"** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTE83aEZMMUZQQl9vMk00RTlmSnVBcVI1VWpRd0oxRjJkdHpGbmR3V3plcUpJb0lWT25PQWRYMnJ0bFhTVzdYUWZrX3pjRzNlR25pVzM1bk4tOF8yR1ZwZHRwS1kyWWZxb0RSTjRwNlZHclBJOU13TDF2dtIBeEFVX3lxTE9NQW9Hb3puYi1KRzVOZW50elFRZExhd2VwTUxhTWNCOW1rT19yWDVIQXIxMjQyZFNkMi0telFQQ284b3NnOUdxYzhFbThQX2dSUGRKVEtjbHJ4Mko4YnlBZHBBaUFWekRGbHk5djh1cTVhQ3VSQm1GVA?oc=5
+9. **[속보] 李대통령 지지율 43% ‘제자리’…국민 10명 중 6명 “경제 나쁘다” 평가 [NBS]** (traffic=매일경제, change=new) - https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uYmt4bnpUQkhweU1HMkQ3TXpiRkN3N2VuTXAyTEJPS3NxVjJPcVM1dVI2SWVBbldkLU9MWHRjOUxUR1NlWko3OXd6dzdPalhGX1JoNnRn?oc=5
+10. **美국무, 트럼프 비판한 젤렌스키 향해 "감사함 몰라" 직격** (traffic=연합뉴스, change=new) - https://news.google.com/rss/articles/CBMiW0FVX3lxTFBBeUtXRkFWRUg5WGZlRGViVjVQcUJIMk1EQVNlUG9YUTd4aE5OMHFrNWVIbnlocy04RU5sRG1HRjBUNVVPMGxkUEREbW0xQUhVS3JSZDl5WkNJSGfSAWBBVV95cUxPcEZvbWQtTjk3TmFTLWxTSFYtdDA5YW9DMS1sVlAwa3haUk5iX0w3ZGFkYVpLWWlEZ0lKb0xWcEhxNEZhZmVMMThSUml0bFg5QWFsejZodF9Na1I1SXdvT00?oc=5
+11. **에스파 닝닝 “개소리 하신다” 누리꾼에 분노 왜?** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMickFVX3lxTE1xNTlNa3ZQUlYzdTFIc3hZdXNXVndrVEt4STlYaURHOEJVUUR0TXM4M21qbjRGc2xnQnFhME56RHk2VEFPSHltbms1bkw2dnZZYU9GZ3VjYmpLZE1IeWpvT2p0elVmMjJLaXJPdVZoUUlaZw?oc=5
+12. **후티 반군 미사일 공격으로 사우디아라비아 고층 건물 피격…13명 부상** (traffic=VOA 한국어 홈페이지, change=new) - https://news.google.com/rss/articles/CBMibkFVX3lxTE8zeFpFRGQ2R3lORzI5ZjFxLUFXY3g2U0tXeGIweW90LWF1MFhldmhOV1o4WnJXcFdrSzdIYmZmdzVwYlVibkJsR3lycnQzMkZkUElYTlY2TFhSTWlQRlNLcE40ZmRpNE8xSThaOU5R0gFwQVVfeXFMUE90RWhvUWpocmFFSjc4dXBxazZrdU9zLXNDc1AtOGlUbmRPV1lCdDdrQ2VLdVFla3VtVE1VNEpzZlE2aDJBQTRMemFvdEdVNE85NlNEMmVyaEVXbTlBY0R3MTlyYkpoQUZNZTFJVW5leg?oc=5
+13. **한미일, 북한 탄도미사일 발사 정보 공유·대응 방안 논의** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTFBwWmVzczdycl84TzZRajdSaFpPQjJpV3EzUG1UeTJFQjVLbUx3RU9wMWNQdC1HbnJ3NlhDYm9XNHFlVzRFcG53V00xU3dLMXlnQUxzX2c2UnpvOUUyY0dNV04wbXdHUzF3QmZJZ2IxQVdaMm9hcjdBStIBeEFVX3lxTE1HNFNVSHVsVmw1XzN1ZklhNVdWUl9SZC1pNzJ0OWhPUzlJcDNTTE45WGRQeE9mcms2NWNkQjJZNkFuQ0ZoYTNfRmRQU3pOUFdZZmc0M1pUc01INDN6alVISGpxMEJ2VnZFVDVUbGNvWkVzZXNwOFJ3WQ?oc=5
+14. **美연준, 기준금리 0.25%p 인상…내년 2차례 추가 인상 시사(종합)** (traffic=연합뉴스, change=new) - https://news.google.com/rss/articles/CBMiW0FVX3lxTFByS0VwZW1pVkpkWGlTTjZUVktLamJsNmRHYW9ESm82Wm9mOGdBQjExajFDRmxzV0oxaG9aTUNERllRNWdTV1JULUYxaGlRZF9venNISTdsN1l5UlnSAWBBVV95cUxNRnVyV3lsczh3OTc4ZHo2TVZkeGQ5WTZXN0RTYmtLajBkQUZYSWtnbjFORHdLSmt4eXB3dEVEWjl2ajZ1MHNKSUttU0NlYWNRZ0J6Nmk0QWFCZjlHelJCYnI?oc=5
+15. **서울 아파트값 −0.05% 내려…전주보다 하락폭 확대** (traffic=KBS 뉴스, change=new) - https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ORWRsb1l5THd5V3JIMHE4NWMzWVJBN0pOMGNKTWFyRkpLVlE2VTJFMEJETGNfMmVSRS0wNWpISEVsQ19ZbFhqMEtic0kwVVRCS0xvTHlKblVNc3c?oc=5
