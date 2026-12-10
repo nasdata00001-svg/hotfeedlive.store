@@ -10,6 +10,7 @@ Real-time Trend Collector for HOTFEED LIVE (hotfeedlive.store):
 - Google News Korea Breaking Headlines
 """
 
+import concurrent.futures
 import datetime
 import email.utils
 import html
@@ -74,6 +75,8 @@ def collect_google_trends():
 
             approx = item.find("{https://trends.google.com/trending/rss}approx_traffic")
             traffic = clean_text(approx.text if approx is not None else "") or "급상승"
+            pic_node = item.find("{https://trends.google.com/trending/rss}picture")
+            pic_url = clean_text(pic_node.text if pic_node is not None else "")
             news_items = item.findall("{https://trends.google.com/trending/rss}news_item")
             snippets = []
             for ni in news_items[:2]:
@@ -85,14 +88,17 @@ def collect_google_trends():
                         "url": clean_text(nurl.text if nurl is not None else "")
                     })
 
-            results.append({
+            entry = {
                 "rank": rank,
                 "keyword": title,
                 "change": "new",
                 "traffic": traffic,
                 "url": f"https://www.google.com/search?q={urllib.parse.quote(title)}",
                 "news": snippets,
-            })
+            }
+            if pic_url:
+                entry["_pic"] = pic_url
+            results.append(entry)
             rank += 1
             if rank > 15:
                 break
@@ -991,7 +997,117 @@ def update_index_seo_blocks(data, out_dir):
         f.write(content)
 
 
-def save_trends(data, out_dir=None):
+def _fetch_keyword_media(task):
+    """Fetch login-free YouTube video IDs and images for a keyword."""
+    kw, source_url, seed_pic = task
+    q = urllib.parse.quote(kw)
+    videos = []
+    images = []
+    if seed_pic:
+        images.append(seed_pic)
+
+    # 1. Extract article/post og:image directly if source_url is a news/community page
+    if source_url and any(dom in source_url for dom in ("news.naver.com", "pann.nate.com")):
+        try:
+            req = urllib.request.Request(source_url, headers=HEADERS)
+            head_html = urllib.request.urlopen(req, timeout=5).read(24000).decode("utf-8", "replace")
+            og_m = re.search(
+                r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
+                head_html,
+                re.IGNORECASE,
+            ) or re.search(
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+                head_html,
+                re.IGNORECASE,
+            )
+            if og_m:
+                img_u = clean_text(og_m.group(1))
+                if img_u.startswith("http") and "logo" not in img_u.lower() and img_u not in images:
+                    images.append(img_u)
+        except Exception:
+            pass
+
+    # 2. YouTube search for playable embed video IDs
+    try:
+        req = urllib.request.Request(f"https://www.youtube.com/results?search_query={q}", headers=HEADERS)
+        raw = urllib.request.urlopen(req, timeout=7).read().decode("utf-8", "replace")
+        seen_vid = set()
+        for m in re.finditer(
+            r'"videoRenderer":\{"videoId":"([a-zA-Z0-9_-]{11})".*?"title":\{"runs":\[\{"text":"([^"\\]{2,80})',
+            raw,
+        ):
+            vid, vtitle = m.group(1), m.group(2)
+            if vid not in seen_vid:
+                seen_vid.add(vid)
+                videos.append({"id": vid, "title": html.unescape(vtitle)})
+            if len(videos) >= 2:
+                break
+        if not videos:
+            for vid in re.findall(r'"videoId":"([a-zA-Z0-9_-]{11})"', raw):
+                if vid not in seen_vid:
+                    seen_vid.add(vid)
+                    videos.append({"id": vid, "title": kw})
+                if len(videos) >= 2:
+                    break
+    except Exception:
+        pass
+
+    # 3. Naver news search thumbnails (fallback / additional images)
+    if len(images) < 3:
+        try:
+            req = urllib.request.Request(f"https://search.naver.com/search.naver?where=news&query={q}", headers=HEADERS)
+            raw = urllib.request.urlopen(req, timeout=6).read(350000).decode("utf-8", "replace")
+            for m in re.findall(r"https://search\.pstatic\.net/common/\?[^\"'\s<>]+", raw):
+                u = html.unescape(m)
+                if "office_logo" in u or "f54_54" in u:
+                    continue
+                if u not in images:
+                    images.append(u)
+                if len(images) >= 4:
+                    break
+        except Exception:
+            pass
+
+    for v in videos:
+        thumb = f"https://i.ytimg.com/vi/{v['id']}/hqdefault.jpg"
+        if thumb not in images:
+            images.append(thumb)
+
+    return kw, {"videos": videos, "images": images[:4]}
+
+
+def write_media_json(data, out_dir):
+    """Collect and write media.json (videos + images) in parallel without bloating trends.json."""
+    tasks = []
+    seen = set()
+    platforms = data.get("platforms", {})
+    for pkey in ("twitter", "signal", "google", "nate", "naver_news", "community", "google_news"):
+        pinfo = platforms.get(pkey, {})
+        for it in pinfo.get("items") or []:
+            kw = (it.get("keyword") or "").strip()
+            seed_pic = it.pop("_pic", "") if isinstance(it, dict) else ""
+            if kw and kw not in seen:
+                seen.add(kw)
+                tasks.append((kw, it.get("url", ""), seed_pic))
+
+    media_items = {}
+    if tasks:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
+            for kw, payload in ex.map(_fetch_keyword_media, tasks):
+                if payload["videos"] or payload["images"]:
+                    media_items[kw] = payload
+
+    media_out = {
+        "updated_at": data.get("updated_at", ""),
+        "items": media_items,
+    }
+    media_path = os.path.join(out_dir, "media.json")
+    with open(media_path, "w", encoding="utf-8") as f:
+        json.dump(media_out, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"[OK] Saved media for {len(media_items)}/{len(tasks)} keywords to {media_path}")
+
+
+def save_trends(data, out_dir=None, collect_media=True):
     if out_dir is None:
         out_dir = os.path.dirname(os.path.abspath(__file__))
 
@@ -1006,6 +1122,16 @@ def save_trends(data, out_dir=None):
     if total_items == 0 and os.path.exists(out_path):
         print("[!] All sources returned 0 items; keeping previous cached files.", file=sys.stderr)
         return False
+
+    if collect_media:
+        write_media_json(data, out_dir)
+    else:
+        # Ensure temporary _pic field is stripped even if collect_media=False
+        for pinfo in data.get("platforms", {}).values():
+            if isinstance(pinfo, dict):
+                for it in pinfo.get("items") or []:
+                    if isinstance(it, dict):
+                        it.pop("_pic", None)
 
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

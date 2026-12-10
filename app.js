@@ -190,8 +190,21 @@ function setupEventListeners() {
         platform,
         rank: Number.isFinite(rankNum) ? rankNum : undefined,
       });
+
+      // Normal left-click: show login-free embed media modal first instead of leaving immediately
+      if (!e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && e.button === 0) {
+        e.preventDefault();
+        openMediaPreviewModal({
+          keyword,
+          platform,
+          rank: Number.isFinite(rankNum) ? rankNum : null,
+          url: trendLink.href,
+        });
+      }
     }
   });
+
+  setupMediaModal();
 
   const mediaGrid = document.querySelector('.media-grid');
   if (mediaGrid) {
@@ -713,6 +726,159 @@ function toggleLike(keyword, platform, btnEl) {
     countSpan.textContent = nextCount > 0 ? String(nextCount) : '';
   }
   trackEvent('like_keyword', { keyword, platform, liked: nextLiked });
+}
+
+let mediaCacheData = null;
+let mediaCachePromise = null;
+
+async function getMediaCache() {
+  if (mediaCacheData) return mediaCacheData;
+  if (mediaCachePromise) return mediaCachePromise;
+  mediaCachePromise = fetch('media.json', { cache: 'no-cache' })
+    .then((r) => (r.ok ? r.json() : { items: {} }))
+    .then((json) => {
+      mediaCacheData = json && json.items ? json.items : {};
+      return mediaCacheData;
+    })
+    .catch(() => {
+      mediaCacheData = {};
+      return mediaCacheData;
+    });
+  return mediaCachePromise;
+}
+
+function closeMediaModal() {
+  const modal = document.getElementById('mediaModal');
+  const body = document.getElementById('mediaModalBody');
+  if (!modal) return;
+  modal.hidden = true;
+  if (body) body.innerHTML = '';
+  document.body.style.overflow = '';
+}
+
+function setupMediaModal() {
+  const closeBtn = document.getElementById('mediaModalClose');
+  const backdrop = document.getElementById('mediaModalBackdrop');
+  if (closeBtn) closeBtn.addEventListener('click', closeMediaModal);
+  if (backdrop) backdrop.addEventListener('click', closeMediaModal);
+  document.addEventListener('keydown', (e) => {
+    const modal = document.getElementById('mediaModal');
+    if (e.key === 'Escape' && modal && !modal.hidden) {
+      closeMediaModal();
+    }
+  });
+}
+
+function findTrendItemContext(platformKey, keyword) {
+  if (!trendData || !trendData.platforms) return null;
+  const pinfo = trendData.platforms[platformKey];
+  if (!pinfo) return null;
+  const found = (pinfo.items || []).find((it) => it.keyword === keyword);
+  return { platformName: pinfo.name || platformKey, item: found || null };
+}
+
+async function openMediaPreviewModal({ keyword, platform, rank, url }) {
+  const modal = document.getElementById('mediaModal');
+  const badgeEl = document.getElementById('mediaModalBadge');
+  const titleEl = document.getElementById('mediaModalTitle');
+  const bodyEl = document.getElementById('mediaModalBody');
+  const footerEl = document.getElementById('mediaModalFooter');
+  if (!modal || !bodyEl || !footerEl) {
+    window.open(url, '_blank', 'noopener,noreferrer');
+    return;
+  }
+
+  const ctx = findTrendItemContext(platform, keyword);
+  const pLabel = ctx ? ctx.platformName : platform;
+  badgeEl.textContent = rank ? `${pLabel} · ${rank}위` : pLabel;
+  titleEl.textContent = keyword;
+  bodyEl.innerHTML = '<div style="text-align:center;padding:32px;color:var(--text-muted);font-size:13.5px;">🎬 로그인 없이 볼 수 있는 임베드 영상·이미지를 불러오고 있습니다...</div>';
+
+  const safeHref = escapeHtml(safeUrl(url));
+  const topicHref = `topic.html?k=${encodeURIComponent(keyword)}`;
+  const googleXSearch = `https://www.google.com/search?q=${encodeURIComponent(`site:x.com "${keyword}"`)}`;
+  const naverImgSearch = `https://search.naver.com/search.naver?where=image&query=${encodeURIComponent(keyword)}`;
+  const ytSearchUrl = `https://www.youtube.com/results?search_query=${encodeURIComponent(keyword)}`;
+
+  footerEl.innerHTML = `
+    <a href="${safeHref}" target="_blank" rel="noopener noreferrer" class="modal-cta primary">원문 바로 열기 ↗</a>
+    ${platform === 'twitter' ? `<a href="${googleXSearch}" target="_blank" rel="noopener noreferrer" class="modal-cta">🔍 X 글 구글 검색(비로그인)</a>` : ''}
+    <a href="${naverImgSearch}" target="_blank" rel="noopener noreferrer" class="modal-cta">🖼️ 이미지 더보기</a>
+    <a href="${ytSearchUrl}" target="_blank" rel="noopener noreferrer" class="modal-cta">▶ 유튜브 검색</a>
+    <a href="${topicHref}" class="modal-cta">📊 순위 그래프</a>
+  `;
+
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+
+  const allMedia = await getMediaCache();
+  if (modal.hidden) return;
+
+  const entry = allMedia[keyword] || { videos: [], images: [] };
+  const videos = Array.isArray(entry.videos) ? entry.videos : [];
+  const images = Array.isArray(entry.images) ? entry.images : [];
+
+  let htmlParts = [];
+  if (platform === 'twitter') {
+    htmlParts.push('<div class="media-modal-note">𝕏 트위터(X)는 비로그인 시 로그인 창이 뜨므로, 로그인 없이 바로 볼 수 있는 관련 영상과 이미지를 먼저 보여드립니다.</div>');
+  }
+
+  if (videos.length > 0) {
+    const firstId = escapeHtml(videos[0].id);
+    const tabs = videos.length > 1
+      ? `<div class="media-video-tabs">${videos.map((v, idx) =>
+          `<button type="button" class="media-video-tab${idx === 0 ? ' active' : ''}" data-vid="${escapeHtml(v.id)}">▶ 영상 ${idx + 1}: ${escapeHtml((v.title || '').slice(0, 26))}</button>`
+        ).join('')}</div>`
+      : '';
+    htmlParts.push(`
+      <div>
+        <div class="media-section-label">🎬 로그인 없는 유튜브 임베드 영상</div>
+        ${tabs}
+        <div class="media-video-box" style="margin-top:8px;">
+          <iframe id="modalYtFrame" src="https://www.youtube-nocookie.com/embed/${firstId}?rel=0" title="${escapeHtml(keyword)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    `);
+  }
+
+  if (images.length > 0) {
+    const imgsHtml = images.map((imgUrl) => {
+      const safeImg = escapeHtml(safeUrl(imgUrl));
+      return `<a href="${safeImg}" target="_blank" rel="noopener noreferrer" class="media-img-link"><img src="${safeImg}" alt="${escapeHtml(keyword)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('a').style.display='none'"></a>`;
+    }).join('');
+    htmlParts.push(`
+      <div>
+        <div class="media-section-label">🖼️ 관련 이미지 미리보기 (클릭 시 크게 보기)</div>
+        <div class="media-img-grid">${imgsHtml}</div>
+      </div>
+    `);
+  }
+
+  const news = ctx && ctx.item && Array.isArray(ctx.item.news) ? ctx.item.news : [];
+  if (news.length > 0) {
+    const newsHtml = news.map((n) =>
+      `<a href="${escapeHtml(safeUrl(n.url))}" target="_blank" rel="noopener noreferrer" class="modal-cta" style="width:100%;justify-content:flex-start;">📰 ${escapeHtml(n.title)}</a>`
+    ).join('');
+    htmlParts.push(`<div><div class="media-section-label">📰 관련 뉴스</div><div style="display:flex;flex-direction:column;gap:6px;">${newsHtml}</div></div>`);
+  }
+
+  if (htmlParts.length === 0 || (videos.length === 0 && images.length === 0)) {
+    htmlParts.push('<div class="media-modal-note">현재 이 키워드의 임베드 미디어 캐시가 없습니다. 아래 <strong>이미지 더보기 / 유튜브 검색 / 원문 바로 열기</strong> 버튼을 이용해 주세요.</div>');
+  }
+
+  bodyEl.innerHTML = htmlParts.join('');
+
+  bodyEl.querySelectorAll('.media-video-tab').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const vid = btn.dataset.vid;
+      const frame = document.getElementById('modalYtFrame');
+      if (frame && vid) {
+        frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?rel=0`;
+      }
+      bodyEl.querySelectorAll('.media-video-tab').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
 }
 
 async function triggerRefresh() {

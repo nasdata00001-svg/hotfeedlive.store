@@ -17,7 +17,7 @@
   <meta name="twitter:image" content="https://hotfeedlive.store/og-image.png">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='36'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
   <link rel="preload" href="trends.json" as="fetch" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261203-2">
+  <link rel="stylesheet" href="style.css?v=20261210">
   <style>
     .topic-nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: var(--accent-primary); font-weight: 600; font-size: 14px; text-decoration: none; }
@@ -90,6 +90,11 @@
         </div>
       </div>
       <div class="platform-chips" id="platformChips"></div>
+    </section>
+
+    <section class="panel-card" id="topicMediaCard" style="margin-bottom:20px;" hidden>
+      <h3>🎬 로그인 없는 임베드 영상 &amp; 이미지 미리보기</h3>
+      <div id="topicMediaArea" style="display:flex;flex-direction:column;gap:14px;"></div>
     </section>
 
     <div class="topic-grid">
@@ -351,6 +356,29 @@
       otherTopics.innerHTML = otherList.map(kw =>
         `<a class="topic-pill" href="topic.html?k=${encodeURIComponent(kw)}"># ${esc(kw)}</a>`
       ).join('');
+
+      // Load login-free embed media (YouTube + images)
+      try {
+        const mRes = await fetch('media.json', { cache: 'no-cache' });
+        if (mRes.ok) {
+          const mJson = await mRes.json();
+          const entry = (mJson.items || {})[keyword];
+          const mediaCard = document.getElementById('topicMediaCard');
+          const mediaArea = document.getElementById('topicMediaArea');
+          if (entry && ((entry.videos && entry.videos.length) || (entry.images && entry.images.length))) {
+            let parts = [];
+            if (entry.videos && entry.videos.length) {
+              const vid = esc(entry.videos[0].id);
+              parts.push(`<div class="media-video-box"><iframe src="https://www.youtube-nocookie.com/embed/${vid}?rel=0" title="${esc(keyword)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`);
+            }
+            if (entry.images && entry.images.length) {
+              parts.push(`<div class="media-img-grid">${entry.images.map(u => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer" class="media-img-link"><img src="${esc(u)}" alt="${esc(keyword)}" referrerpolicy="no-referrer" loading="lazy" onerror="this.closest('a').style.display='none'"></a>`).join('')}</div>`);
+            }
+            mediaArea.innerHTML = parts.join('');
+            mediaCard.hidden = false;
+          }
+        }
+      } catch {}
 
       // Load archive history for chart
       try {
