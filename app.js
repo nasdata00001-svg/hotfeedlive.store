@@ -53,8 +53,51 @@ const IS_LOCAL_SERVER = ['localhost', '127.0.0.1'].includes(window.location.host
 const ALERT_STORAGE_KEY = 'hotfeed_alert_keywords';
 const LIKE_STORAGE_KEY = 'hotfeed_likes';
 const LAST_NOTIFIED_KEY = 'hotfeed_last_notified_at';
+const HIDE_ADS_STORAGE_KEY = 'hotfeed_hide_ads';
 
+const btnAdFilter = document.getElementById('btnAdFilter');
+const adFilterLabel = document.getElementById('adFilterLabel');
+const adCountBadge = document.getElementById('adCountBadge');
 const btnAlertToggle = document.getElementById('btnAlertToggle');
+
+let hideSuspectedAds = localStorage.getItem(HIDE_ADS_STORAGE_KEY) === 'true';
+
+const AD_STRONG_RE = /(?:광고|협찬|유료광고|할인|특가|세일|쿠폰|프로모션|사은품|무료증정|선착순|사전예약|사전등록|공동구매|공구|최저가|추천인|초대코드|리워드|앱테크|에어드랍|리딩방|급등주|카지노|바카라|토토|배팅|먹튀|분양|모델하우스|톡딜|쇼핑라이브|원데이딜|내돈내산|체험단)/i;
+const AD_MEDIUM_WORDS = ['이벤트', '출시', '런칭', '신제품', '신상', '한정판', '굿즈', '콜라보', '오픈런', '팝업스토어', '토큰', '코인', '프레스티지', '해피밀', '당첨', '응모', '적립금', '캐시백', '브랜드', '기념', '포인트', '구독', '렌탈', '후기', '추천템', '신분', '안경', '스마트', '실버니아', '실바니안'];
+const AD_MONEY_RE = /(?:\d+\s*(?:억|만원|원|%)|무료)/i;
+const AD_NEWS_GUARD_RE = /(?:\[속보\]|속보|국회|경찰|검찰|구속|체포|사망|화재|폭발|법원|대법|탄핵|후보자|장관|정부|기준금리|금리|파업|수사|재판|의원|국정원|피격|대통령|지지율|방사선사|선고|징역|송치)/;
+
+function isSuspectedAd(item, platformKey) {
+  const text = `${item && item.keyword ? item.keyword : ''}`.trim();
+  if (!text) return false;
+
+  let score = 0;
+  if (AD_STRONG_RE.test(text)) score += 2;
+
+  const lower = text.toLowerCase();
+  let medHits = 0;
+  AD_MEDIUM_WORDS.forEach((w) => {
+    if (lower.includes(w)) medHits += 1;
+  });
+  score += Math.min(2, medHits);
+
+  if (medHits >= 1 && AD_MONEY_RE.test(text)) {
+    score += 1;
+  }
+
+  if (platformKey === 'twitter' && text.startsWith('#')) {
+    const isFandomBirthday = /(?:생일|축하|최애|데이$)/.test(text);
+    if (!isFandomBirthday && medHits >= 1) {
+      score += 1;
+    }
+  }
+
+  if (AD_NEWS_GUARD_RE.test(text)) {
+    score -= 2;
+  }
+
+  return score >= 2;
+}
 const alertCountBadge = document.getElementById('alertCountBadge');
 const alertPanel = document.getElementById('alertPanel');
 const btnEnablePush = document.getElementById('btnEnablePush');
@@ -94,6 +137,7 @@ document.addEventListener('DOMContentLoaded', () => {
     updateSearchClearState();
   }
 
+  setupAdFilter();
   setupAlertSystem();
   startCountdown();
   setupEventListeners();
@@ -559,6 +603,33 @@ function applyTrendData(data) {
   }
 }
 
+function setupAdFilter() {
+  if (!btnAdFilter) return;
+
+  const syncAdFilterBtn = () => {
+    btnAdFilter.classList.toggle('active', hideSuspectedAds);
+    btnAdFilter.setAttribute('aria-pressed', hideSuspectedAds ? 'true' : 'false');
+    if (adFilterLabel) {
+      adFilterLabel.textContent = hideSuspectedAds ? '광고의심 숨김 ON' : '광고의심 숨기기';
+    }
+  };
+
+  btnAdFilter.addEventListener('click', () => {
+    hideSuspectedAds = !hideSuspectedAds;
+    localStorage.setItem(HIDE_ADS_STORAGE_KEY, hideSuspectedAds ? 'true' : 'false');
+    syncAdFilterBtn();
+    renderGrid();
+    const adCount = adCountBadge ? Number(adCountBadge.textContent) || 0 : 0;
+    trackEvent('toggle_ad_filter', { hide_ads: hideSuspectedAds, ad_count: adCount });
+    showToast(
+      hideSuspectedAds ? '🟡 광고의심 글을 목록에서 숨겼습니다.' : '🟡 광고의심 글을 다시 표시합니다.',
+      '🟡'
+    );
+  });
+
+  syncAdFilterBtn();
+}
+
 function setupAlertSystem() {
   if (!btnAlertToggle || !alertPanel) return;
 
@@ -790,7 +861,8 @@ async function openMediaPreviewModal({ keyword, platform, rank, url }) {
 
   const ctx = findTrendItemContext(platform, keyword);
   const pLabel = ctx ? ctx.platformName : platform;
-  badgeEl.textContent = rank ? `${pLabel} · ${rank}위` : pLabel;
+  const suspectedAd = isSuspectedAd(ctx && ctx.item ? ctx.item : { keyword }, platform);
+  badgeEl.textContent = `${rank ? `${pLabel} · ${rank}위` : pLabel}${suspectedAd ? ' · 🟡 광고의심' : ''}`;
 
   const safeTargetUrl = safeUrl(url);
   const safeHref = escapeHtml(safeTargetUrl);
@@ -956,6 +1028,7 @@ function renderGrid() {
 
   const targets = Object.keys(platforms).filter((k) => k !== 'all');
   let totalRendered = 0;
+  let totalAdCount = 0;
 
   targets.forEach((key) => {
     const pInfo = platforms[key];
@@ -973,7 +1046,24 @@ function renderGrid() {
       });
     }
 
-    if (items.length === 0 && searchQuery) {
+    let hiddenHere = 0;
+    const classified = items.map((item) => {
+      const ad = isSuspectedAd(item, key);
+      if (ad) totalAdCount += 1;
+      return { item, ad };
+    });
+
+    const visibleEntries = hideSuspectedAds
+      ? classified.filter((entry) => {
+          if (entry.ad) {
+            hiddenHere += 1;
+            return false;
+          }
+          return true;
+        })
+      : classified;
+
+    if (visibleEntries.length === 0 && searchQuery) {
       return;
     }
 
@@ -986,9 +1076,10 @@ function renderGrid() {
     const alerts = getAlertKeywords();
     const likes = getLikesMap();
 
-    const listHtml = items
-      .map((item) => {
+    const listHtml = visibleEntries
+      .map(({ item, ad }) => {
         const stateBadge = getStateBadge(item.change);
+        const adBadge = ad ? '<span class="state-badge state-ad notranslate">광고의심</span>' : '';
         const trafficPill = item.traffic
           ? `<span class="traffic-pill">${escapeHtml(item.traffic)}</span>`
           : '';
@@ -1002,13 +1093,14 @@ function renderGrid() {
         const likeInfo = likes[kwRaw] || { liked: false, count: 0 };
 
         return `
-          <li class="trend-row${isHit ? ' alert-hit' : ''}">
+          <li class="trend-row${isHit ? ' alert-hit' : ''}${ad ? ' ad-suspected' : ''}">
             <a href="${href}" target="_blank" rel="noopener noreferrer" class="trend-item" data-platform="${keyEscaped}" data-keyword="${kwEscaped}" data-rank="${rankEscaped}" title="${kwEscaped}">
               <div class="trend-item-left">
                 <span class="rank-badge notranslate">${rankEscaped}</span>
                 <span class="trend-keyword">${kwEscaped}</span>
               </div>
               <div class="trend-item-right">
+                ${adBadge}
                 ${trafficPill}
                 ${stateBadge}
               </div>
@@ -1023,6 +1115,10 @@ function renderGrid() {
       })
       .join('');
 
+    const emptyNotice = hiddenHere > 0
+      ? `<li style="color:var(--text-dim);font-size:13px;padding:12px;">광고의심 ${hiddenHere}건이 필터링되어 숨겨졌습니다.</li>`
+      : '<li style="color:var(--text-dim);font-size:13px;padding:12px;">표시할 키워드가 없습니다.</li>';
+
     card.innerHTML = `
       <div class="card-header">
         <div class="platform-title">
@@ -1032,15 +1128,19 @@ function renderGrid() {
             ${pInfo.description ? `<p class="platform-desc">${escapeHtml(pInfo.description)}</p>` : ''}
           </div>
         </div>
-        <span class="platform-tag notranslate">${items.length}개</span>
+        <span class="platform-tag notranslate">${visibleEntries.length}개</span>
       </div>
       <ul class="trend-list">
-        ${listHtml || '<li style="color:var(--text-dim);font-size:13px;padding:12px;">표시할 키워드가 없습니다.</li>'}
+        ${listHtml || emptyNotice}
       </ul>
     `;
 
     trendsGrid.appendChild(card);
   });
+
+  if (adCountBadge) {
+    adCountBadge.textContent = String(totalAdCount);
+  }
 
   lastRenderedPlatforms = totalRendered;
 

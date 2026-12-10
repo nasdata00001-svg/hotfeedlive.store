@@ -151,7 +151,7 @@
   </script>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='36'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
   <link rel="preload" href="trends.json" as="fetch" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261210-2">
+  <link rel="stylesheet" href="style.css?v=20261210-3">
 </head>
 <body>
   <div class="container">
@@ -239,6 +239,11 @@
           <input type="text" id="searchInput" class="search-input" placeholder="실시간 키워드·언론사 통합 검색 (예: 금리, 야구, 엔비디아, 한겨레...)" autocomplete="off" aria-label="실시간 키워드 검색">
           <button type="button" id="clearSearchBtn" class="search-clear-btn" title="검색어 지우기" aria-label="검색어 지우기">✕</button>
         </div>
+        <button type="button" id="btnAdFilter" class="btn-ad-filter" aria-pressed="false" title="광고가 의심되는 홍보·이벤트 글을 목록에서 숨깁니다">
+          <span class="notranslate" aria-hidden="true">🟡</span>
+          <span id="adFilterLabel">광고의심 숨기기</span>
+          <span id="adCountBadge" class="ad-count-badge notranslate">0</span>
+        </button>
         <button type="button" id="btnAlertToggle" class="btn-alert" aria-expanded="false" aria-controls="alertPanel">
           <span class="notranslate" aria-hidden="true">🔔</span>
           <span>키워드 알림</span>
@@ -459,7 +464,7 @@
     }
   </script>
 
-  <script src="app.js?v=20261210-2" defer></script>
-  <script type="module" src="firebase-analytics.js?v=20261210-2"></script>
+  <script src="app.js?v=20261210-3" defer></script>
+  <script type="module" src="firebase-analytics.js?v=20261210-3"></script>
 </body>
 </html>
