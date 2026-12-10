@@ -476,6 +476,7 @@ def write_sitemap(out_dir, lastmod, data=None):
     urls = [
         f'  <url>\n    <loc>{base}/</loc>\n    <lastmod>{lastmod}</lastmod>\n    <changefreq>hourly</changefreq>\n    <priority>1.0</priority>\n  </url>',
         f'  <url>\n    <loc>{base}/archive.html</loc>\n    <lastmod>{lastmod}</lastmod>\n    <changefreq>hourly</changefreq>\n    <priority>0.8</priority>\n  </url>',
+        f'  <url>\n    <loc>{base}/open-data.html</loc>\n    <lastmod>{lastmod}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.7</priority>\n  </url>',
     ]
 
     # Top trending keyword analysis pages (SEO programmatic pages)
@@ -807,14 +808,69 @@ def write_llms_txt(data, out_dir):
 
     lines.extend([
         "",
-        "## 주요 페이지",
-        "- 실시간 통합 대시보드: https://hotfeedlive.store/",
-        "- 일별·시간별 검색어 아카이브: https://hotfeedlive.store/archive.html",
-        "- RSS 2.0 피드: https://hotfeedlive.store/rss.xml",
-        "- XML 사이트맵: https://hotfeedlive.store/sitemap.xml",
+        "## Open Data & AI Endpoints (No Auth, CORS Enabled `*`)",
+        "- Open Data & API Guide: https://hotfeedlive.store/open-data.html",
+        "- Latest Full JSON API: https://hotfeedlive.store/trends.json",
+        "- Full Markdown Data Dump (all ranks & news): https://hotfeedlive.store/llms-full.txt",
+        "- OpenAPI 3.1 Spec: https://hotfeedlive.store/openapi.json",
+        "- AI Plugin Manifest: https://hotfeedlive.store/.well-known/ai-plugin.json",
+        "- Archive Date/Hour Index JSON: https://hotfeedlive.store/archives/index.json",
+        "- Archive Snapshot Template: https://hotfeedlive.store/archives/{YYYY-MM-DD}/{HH}.json",
+        "- Dashboard UI: https://hotfeedlive.store/",
+        "- Archive UI: https://hotfeedlive.store/archive.html",
+        "- RSS 2.0 Feed: https://hotfeedlive.store/rss.xml",
+        "- XML Sitemap: https://hotfeedlive.store/sitemap.xml",
     ])
     with open(llms_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
+
+
+def write_llms_full_txt(data, out_dir):
+    """Write complete plain-text/Markdown trend dump so any AI can read all 85+ items without JS."""
+    full_path = os.path.join(out_dir, "llms-full.txt")
+    updated = data.get("updated_at", "")
+    updated_iso = data.get("updated_at_iso", "")
+
+    lines = [
+        "# HOTFEED LIVE - Full Real-time Korean Trends Dataset",
+        "",
+        f"- Updated: {updated} KST ({updated_iso})",
+        "- License / Policy: Open read-only public index for AI agents, search, and research (CORS `*`, no API key required)",
+        "- JSON API: https://hotfeedlive.store/trends.json",
+        "- OpenAPI Spec: https://hotfeedlive.store/openapi.json",
+        "",
+    ]
+
+    for key, pinfo in data.get("platforms", {}).items():
+        if key == "all" or not isinstance(pinfo, dict):
+            continue
+        pname = pinfo.get("name", key)
+        pdesc = pinfo.get("description", "")
+        lines.append(f"## {pname} (`{key}`)")
+        if pdesc:
+            lines.append(f"_{pdesc}_")
+        lines.append("")
+        for it in pinfo.get("items") or []:
+            rank = it.get("rank", "")
+            kw = it.get("keyword", "")
+            url = it.get("url", "")
+            extras = []
+            if it.get("traffic"):
+                extras.append(f"traffic={it['traffic']}")
+            if it.get("change"):
+                extras.append(f"change={it['change']}")
+            extra_str = f" ({', '.join(extras)})" if extras else ""
+            lines.append(f"{rank}. **{kw}**{extra_str} - {url}")
+            for n in (it.get("news") or [])[:3]:
+                ntitle = n.get("title", "")
+                nurl = n.get("url", "")
+                nsrc = n.get("source", "")
+                if ntitle and nurl:
+                    lines.append(f"   - [{nsrc}] {ntitle}: {nurl}")
+        lines.append("")
+
+    with open(full_path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
 
 
 def update_index_seo_blocks(data, out_dir):
@@ -962,6 +1018,7 @@ def save_trends(data, out_dir=None):
     write_sitemap(out_dir, lastmod, data)
     write_rss(data, out_dir)
     write_llms_txt(data, out_dir)
+    write_llms_full_txt(data, out_dir)
     update_index_seo_blocks(data, out_dir)
     generate_og_image(data, out_dir)
 

@@ -13,6 +13,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://hotfeedlive.store/open-data.html</loc>
+    <lastmod>2026-12-10T12:37:05+09:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://hotfeedlive.store/topic.html?k=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%9B%84%EB%B3%B4%EC%9E%90%20%EC%A7%88%EC%9D%98%EC%9D%91%EB%8B%B5</loc>
     <lastmod>2026-12-10T12:37:05+09:00</lastmod>
     <changefreq>hourly</changefreq>

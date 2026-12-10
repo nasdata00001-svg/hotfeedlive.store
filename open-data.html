@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HOTFEED LIVE 오픈 데이터 &amp; AI 크롤링 API 안내</title>
+  <meta name="description" content="HOTFEED LIVE의 실시간 한국 검색어·속보·아카이브 JSON, RSS, OpenAPI, llms.txt 데이터를 누구나 무료·무인증·CORS 제한 없이 자유롭게 수집·활용할 수 있습니다.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hotfeedlive.store/open-data.html">
+  <link rel="service-desc" type="application/json" href="https://hotfeedlive.store/openapi.json">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-size='36'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css?v=20261203-2">
+  <style>
+    .od-nav { margin-bottom: 18px; }
+    .back-link { color: var(--accent-primary); font-weight: 600; font-size: 14px; text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    .od-card { background: var(--bg-secondary); border: 1px solid var(--border-subtle); border-radius: var(--radius-lg); padding: 22px; margin-bottom: 18px; box-shadow: var(--shadow-card); }
+    .od-card h2, .od-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .od-desc { font-size: 13.5px; color: var(--text-muted); margin-bottom: 14px; }
+    .ep-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .ep-table th, .ep-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-subtle); vertical-align: top; }
+    .ep-table th { color: var(--text-muted); font-weight: 600; font-size: 12px; }
+    .ep-table a { color: var(--accent-primary); font-weight: 600; text-decoration: none; word-break: break-all; }
+    .ep-table a:hover { text-decoration: underline; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px 16px; border-radius: var(--radius-sm); overflow-x: auto; font-size: 12.5px; line-height: 1.55; margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <a href="/" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit;">
+          <div class="logo-badge notranslate" aria-hidden="true">🔥</div>
+          <div class="brand-text">
+            <h1 class="notranslate">HOTFEED LIVE</h1>
+            <p>오픈 데이터 · AI 크롤링 &amp; 공개 API</p>
+          </div>
+        </a>
+      </div>
+    </header>
+
+    <div class="od-nav">
+      <a href="/" class="back-link">← 실시간 대시보드로 돌아가기</a>
+    </div>
+
+    <section class="od-card">
+      <h2>🤖 AI · 개발자 오픈 데이터 안내</h2>
+      <p class="od-desc">HOTFEED LIVE의 모든 공개 데이터 엔드포인트는 <strong>인증 키 없음 · CORS 전체 허용(<code>*</code>) · 모든 검색/AI 크롤러 허용</strong> 정책으로 운영됩니다. AI 에이전트, 챗봇, 대시보드, 연구 스크립트에서 자유롭게 가져다 쓰실 수 있습니다.</p>
+
+      <table class="ep-table">
+        <thead>
+          <tr><th>엔드포인트</th><th>형식</th><th>설명</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="/trends.json" target="_blank">/trends.json</a></td><td>JSON</td><td>최신 1시간 단위 7개 플랫폼 전체 실시간 검색어·뉴스·URL</td></tr>
+          <tr><td><a href="/llms.txt" target="_blank">/llms.txt</a></td><td>Markdown</td><td>LLM·AI 검색엔진용 핵심 요약 및 엔드포인트 목록</td></tr>
+          <tr><td><a href="/llms-full.txt" target="_blank">/llms-full.txt</a></td><td>Markdown</td><td>전 플랫폼 전체 순위·링크·관련 뉴스 통합 덤프 (JS 없이 읽기 최적화)</td></tr>
+          <tr><td><a href="/openapi.json" target="_blank">/openapi.json</a></td><td>OpenAPI 3.1</td><td>AI 에이전트/Action 자동 연동용 API 명세서</td></tr>
+          <tr><td><a href="/.well-known/ai-plugin.json" target="_blank">/.well-known/ai-plugin.json</a></td><td>JSON</td><td>AI 플러그인 자동 탐색 매니페스트</td></tr>
+          <tr><td><a href="/archives/index.json" target="_blank">/archives/index.json</a></td><td>JSON</td><td>과거 날짜/시간별 아카이브 목록 (<code>/archives/YYYY-MM-DD/HH.json</code> 조회용)</td></tr>
+          <tr><td><a href="/rss.xml" target="_blank">/rss.xml</a></td><td>RSS 2.0</td><td>플랫폼별 매시간 피드</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="od-card">
+      <h3>💻 빠른 연동 예제</h3>
+      <p class="od-desc">Python / JavaScript(브라우저 CORS 지원) / curl 어디서나 1줄로 호출할 수 있습니다.</p>
+      <strong>Python</strong>
+      <pre>import urllib.request, json
+data = json.loads(urllib.request.urlopen("https://hotfeedlive.store/trends.json").read())
+print(data["updated_at"], data["platforms"]["signal"]["items"][:5])</pre>
+
+      <strong style="display:block;margin-top:14px;">JavaScript (브라우저 · Node)</strong>
+      <pre>const res = await fetch("https://hotfeedlive.store/trends.json");
+const data = await res.json();
+console.log(data.updated_at, data.platforms.twitter.items);</pre>
+
+      <strong style="display:block;margin-top:14px;">AI 에이전트용 전체 텍스트 한 번에 읽기</strong>
+      <pre>curl -s https://hotfeedlive.store/llms-full.txt</pre>
+    </section>
+
+    <footer>
+      <p>© 2026 <span class="notranslate">HOTFEED LIVE (hotfeedlive.store)</span> · <a href="/" style="color:var(--accent-primary);">실시간 대시보드</a> · <a href="/archive.html" style="color:var(--accent-primary);">아카이브</a></p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -21,8 +21,15 @@
 - 커뮤니티 핫토픽: 병원비 빌려달라는 사촌오빠네, 방금 뜬 윈터 정국 일본 목격설 + 실트 점령한 방탄 ..., 남자친구 부모님의 결혼 반대 조언을 구합니다, 남편을 오빠라고 부르는 게 그렇게 이상한가요, 임신 소식 알렸는데 반응이 너무 미지근함
 - 주요 언론 속보: 한준호 “학력·경력 더 정확히 말씀드렸어야”…청문회서 사과, 브레이크 없는 與, ‘조희대 탄핵안’ 보고 다음날 표결 밀어붙여, 대법, 14일 이상민 내란 사건 선고…구속 만료 나흘 전, 촉법소년 연령 하향, 가석방 없는 무기형 추진···‘엄벌주의’로 지지율 올리나, 철도 노사, 교섭 타결…오늘 열차 정상운행
 
-## 주요 페이지
-- 실시간 통합 대시보드: https://hotfeedlive.store/
-- 일별·시간별 검색어 아카이브: https://hotfeedlive.store/archive.html
-- RSS 2.0 피드: https://hotfeedlive.store/rss.xml
-- XML 사이트맵: https://hotfeedlive.store/sitemap.xml
+## Open Data & AI Endpoints (No Auth, CORS Enabled `*`)
+- Open Data & API Guide: https://hotfeedlive.store/open-data.html
+- Latest Full JSON API: https://hotfeedlive.store/trends.json
+- Full Markdown Data Dump (all ranks & news): https://hotfeedlive.store/llms-full.txt
+- OpenAPI 3.1 Spec: https://hotfeedlive.store/openapi.json
+- AI Plugin Manifest: https://hotfeedlive.store/.well-known/ai-plugin.json
+- Archive Date/Hour Index JSON: https://hotfeedlive.store/archives/index.json
+- Archive Snapshot Template: https://hotfeedlive.store/archives/{YYYY-MM-DD}/{HH}.json
+- Dashboard UI: https://hotfeedlive.store/
+- Archive UI: https://hotfeedlive.store/archive.html
+- RSS 2.0 Feed: https://hotfeedlive.store/rss.xml
+- XML Sitemap: https://hotfeedlive.store/sitemap.xml

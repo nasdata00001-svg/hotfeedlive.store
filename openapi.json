@@ -1,0 +1,167 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "HOTFEED LIVE Open Data API",
+    "version": "1.0.0",
+    "description": "Free, CORS-enabled hourly Korean real-time search trends, breaking news, and community hot topics aggregated across 7 platforms (X, Naver Signal, Google Trends, Nate, Naver Ranking News, Nate Pann, Google News Korea). No API key required.",
+    "contact": {
+      "name": "HOTFEED LIVE",
+      "url": "https://hotfeedlive.store/open-data.html"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://hotfeedlive.store",
+      "description": "Production CDN (CORS enabled, updated hourly)"
+    }
+  ],
+  "paths": {
+    "/trends.json": {
+      "get": {
+        "operationId": "getLatestTrends",
+        "summary": "Get latest hourly Korean real-time trends",
+        "description": "Returns the latest hourly snapshot across all 7 Korean platforms including keywords, ranks, traffic/change badges, URLs, and related news.",
+        "responses": {
+          "200": {
+            "description": "Latest trends JSON payload",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrendSnapshot"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/archives/index.json": {
+      "get": {
+        "operationId": "getArchiveIndex",
+        "summary": "List available archive dates and hours",
+        "description": "Returns a mapping of YYYY-MM-DD date keys to arrays of available HH (2-digit KST hour) strings.",
+        "responses": {
+          "200": {
+            "description": "Archive date-to-hours map",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "array",
+                    "items": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/archives/{date}/{hour}.json": {
+      "get": {
+        "operationId": "getArchiveSnapshot",
+        "summary": "Get historical trends snapshot for a specific KST date and hour",
+        "parameters": [
+          {
+            "name": "date",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "example": "2026-12-10" }
+          },
+          {
+            "name": "hour",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string", "example": "12" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Historical snapshot JSON",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrendSnapshot"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/llms.txt": {
+      "get": {
+        "operationId": "getLlmsSummary",
+        "summary": "Concise Markdown summary of current top Korean trends and endpoints for LLMs",
+        "responses": {
+          "200": {
+            "description": "Plain text / Markdown summary",
+            "content": { "text/plain": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getLlmsFullDump",
+        "summary": "Complete Markdown dump of all ranked keywords, URLs, and related news across all 7 platforms",
+        "responses": {
+          "200": {
+            "description": "Complete Markdown dump for AI agents",
+            "content": { "text/plain": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "TrendItem": {
+        "type": "object",
+        "properties": {
+          "rank": { "type": "integer" },
+          "keyword": { "type": "string" },
+          "url": { "type": "string" },
+          "change": { "type": "string" },
+          "traffic": { "type": "string" },
+          "news": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string" },
+                "url": { "type": "string" },
+                "source": { "type": "string" }
+              }
+            }
+          }
+        }
+      },
+      "TrendSnapshot": {
+        "type": "object",
+        "properties": {
+          "updated_at": { "type": "string" },
+          "updated_at_iso": { "type": "string" },
+          "timezone": { "type": "string" },
+          "next_update_in_seconds": { "type": "integer" },
+          "platforms": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "icon": { "type": "string" },
+                "description": { "type": "string" },
+                "items": {
+                  "type": "array",
+                  "items": { "$ref": "#/components/schemas/TrendItem" }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

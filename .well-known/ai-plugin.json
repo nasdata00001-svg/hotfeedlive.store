@@ -1,0 +1,16 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "HOTFEED LIVE",
+  "name_for_model": "hotfeed_live_korea_trends",
+  "description_for_human": "대한민국 주요 플랫폼 실시간 검색어·화제 뉴스·커뮤니티 핫이슈 매시간 오픈 데이터",
+  "description_for_model": "Fetch hourly Korean real-time search trends, viral hashtags, breaking news, and community hot topics from X, Naver Signal, Google Trends, Nate, Naver News, Nate Pann, and Google News Korea. Public read-only JSON and Markdown endpoints require no auth.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://hotfeedlive.store/openapi.json"
+  },
+  "logo_url": "https://hotfeedlive.store/og-image.png",
+  "legal_info_url": "https://hotfeedlive.store/open-data.html"
+}

@@ -30,7 +30,7 @@ User-agent: bingbot
 Allow: /
 Disallow: /api/
 
-# AI Search & Briefing Crawlers
+# AI Search, Agents & Open Crawlers (Explicitly Allowed)
 User-agent: Google-Extended
 Allow: /
 Disallow: /api/
@@ -55,13 +55,41 @@ User-agent: ClaudeBot
 Allow: /
 Disallow: /api/
 
+User-agent: anthropic-ai
+Allow: /
+Disallow: /api/
+
+User-agent: CCBot
+Allow: /
+Disallow: /api/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /api/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /api/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /api/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /api/
+
 User-agent: Applebot
 Allow: /
 Disallow: /api/
 
-# Default
+# Default (All Crawlers & Scrapers Welcome)
 User-agent: *
 Allow: /
 Disallow: /api/
 
+# Discovery
 Sitemap: https://hotfeedlive.store/sitemap.xml
+# AI Context: https://hotfeedlive.store/llms.txt
+# Full AI Dump: https://hotfeedlive.store/llms-full.txt
+# OpenAPI Spec: https://hotfeedlive.store/openapi.json
