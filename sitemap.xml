@@ -2,85 +2,85 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://hotfeedlive.store/</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hotfeedlive.store/open-data.html</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EA%B0%95%EC%9C%A0%EC%A0%95%20%ED%9B%84%EB%B3%B4%EC%9E%90%20%EC%9D%B8%EC%82%AC%EC%B2%AD%EB%AC%B8%ED%9A%8C</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=%ED%97%8C%EC%9E%AC%2C%20%EC%A1%B0%ED%9D%AC%EB%8C%80%20%ED%83%84%ED%95%B5%EC%8B%AC%ED%8C%90%20%EC%A7%84%ED%96%89</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EC%8C%8D%EB%91%A5%EC%9D%B4%20%ED%8C%90%EB%8B%A4%20%EB%A3%A8%EC%9D%B4%ED%9B%84%EC%9D%B4%EB%B0%94%EC%98%A4%20%EC%B6%9C%EA%B5%AD</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=%EC%B2%9C%EB%8C%80%EC%97%BD%20%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%20%EA%B6%8C%ED%95%9C%EB%8C%80%ED%96%89</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EC%A0%95%EC%8B%9C%20%EB%8C%80%ED%95%99%EC%9E%85%ED%95%99%EC%A0%95%EB%B3%B4%EB%B0%95%EB%9E%8C%ED%9A%8C%20%EA%B0%9C%EB%A7%89</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=%EC%95%88%EC%84%B8%EC%98%81%2C%20%EC%99%95%EC%A6%88%EC%9D%B4%EC%97%90%EA%B2%8C%20%EC%99%84%ED%8C%A8</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotfeedlive.store/topic.html?k=%23%EB%A6%AC%EB%94%94%EB%A6%AC%EC%BA%A1_%EB%82%B4%EC%84%9C%EC%9E%AC%EC%97%B0%EB%A7%90%EA%B2%B0%EC%82%B0</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotfeedlive.store/topic.html?k=%EB%82%98%EC%9D%98%202026%EB%85%84</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EC%B9%9C%EA%B5%AC%EC%99%80%20%EA%B6%81%ED%95%A9%20%EB%B3%B4%EA%B3%A0</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=%EC%B9%9C%EA%B5%AC%EC%99%80%20%EA%B6%81%ED%95%A9</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EC%9C%A4%EB%AC%B8%EC%8B%9D</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=nba</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EB%AC%B5%EC%9D%B8%ED%9D%AC</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=%EB%84%A4%EC%9D%BC</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://hotfeedlive.store/topic.html?k=%EC%8B%A0%EB%B6%84%EC%A6%9D</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <loc>https://hotfeedlive.store/topic.html?k=%EC%95%88%EC%84%B8%EC%98%81%20%EA%B2%BD%EA%B8%B0</loc>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotfeedlive.store/topic.html?k=%ED%98%BC%EC%A0%84%EC%88%9C%EA%B2%B0%20%EB%84%88%EB%AC%B4%20%ED%9E%98%EB%93%A4%EC%96%B4%EC%9A%94</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-11-26</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-11-27</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -158,7 +158,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-11-28</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -296,7 +296,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-11-29</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -434,7 +434,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-11-30</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -548,7 +548,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-01</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -626,7 +626,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-02</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -692,7 +692,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-03</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -758,7 +758,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-04</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -842,7 +842,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-05</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -968,7 +968,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-06</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1106,7 +1106,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-07</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1220,7 +1220,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-08</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1328,7 +1328,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-09</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1418,7 +1418,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-10</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1502,7 +1502,7 @@
   </url>
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-11</loc>
-    <lastmod>2026-12-11T14:31:17+09:00</lastmod>
+    <lastmod>2026-12-11T16:37:02+09:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1539,6 +1539,12 @@
   <url>
     <loc>https://hotfeedlive.store/archive.html?date=2026-12-11&amp;hour=14</loc>
     <lastmod>2026-12-11T14:00:00+09:00</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://hotfeedlive.store/archive.html?date=2026-12-11&amp;hour=16</loc>
+    <lastmod>2026-12-11T16:00:00+09:00</lastmod>
     <changefreq>never</changefreq>
     <priority>0.5</priority>
   </url>
