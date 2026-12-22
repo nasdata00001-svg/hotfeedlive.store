@@ -1,6 +1,6 @@
 # HOTFEED LIVE - Full Real-time Korean Trends Dataset
 
-- Updated: 2026-12-22 08:29:03 KST (2026-12-22T08:29:03+09:00)
+- Updated: 2026-12-22 14:50:36 KST (2026-12-22T14:50:36+09:00)
 - License / Policy: Open read-only public index for AI agents, search, and research (CORS `*`, no API key required)
 - JSON API: https://hotfeedlive.store/trends.json
 - OpenAPI Spec: https://hotfeedlive.store/openapi.json
@@ -8,132 +8,132 @@
 ## X (구 트위터) (`twitter`)
 _실시간 대한민국 트렌드 및 바이럴 해시태그_
 
-1. **#봄툰BL사주** (traffic=실시간, change=hot) - https://x.com/search?q=%23%EB%B4%84%ED%88%B0BL%EC%82%AC%EC%A3%BC
+1. **평할머니** (traffic=실시간, change=hot) - https://x.com/search?q=%ED%8F%89%ED%95%A0%EB%A8%B8%EB%8B%88
 2. **꼬들 1816** (traffic=실시간, change=hot) - https://x.com/search?q=%EA%BC%AC%EB%93%A4%201816
-3. **#TheB_loves_ERIC** (traffic=실시간, change=hot) - https://x.com/search?q=%23TheB_loves_ERIC
-4. **공수 조합** (traffic=실시간, change=hot) - https://x.com/search?q=%EA%B3%B5%EC%88%98%20%EC%A1%B0%ED%95%A9
-5. **동지모닝** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%8F%99%EC%A7%80%EB%AA%A8%EB%8B%9D
-6. **연속 상승** (traffic=실시간, change=hot) - https://x.com/search?q=%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9
-7. **#파스텔_연말결산** (traffic=실시간, change=hot) - https://x.com/search?q=%23%ED%8C%8C%EC%8A%A4%ED%85%94_%EC%97%B0%EB%A7%90%EA%B2%B0%EC%82%B0
-8. **#리센느_천일간_온세상을물들여** (traffic=실시간, change=hot) - https://x.com/search?q=%23%EB%A6%AC%EC%84%BC%EB%8A%90_%EC%B2%9C%EC%9D%BC%EA%B0%84_%EC%98%A8%EC%84%B8%EC%83%81%EC%9D%84%EB%AC%BC%EB%93%A4%EC%97%AC
-9. **#여자가몇이나죽어야_대응할거냐** (traffic=실시간, change=hot) - https://x.com/search?q=%23%EC%97%AC%EC%9E%90%EA%B0%80%EB%AA%87%EC%9D%B4%EB%82%98%EC%A3%BD%EC%96%B4%EC%95%BC_%EB%8C%80%EC%9D%91%ED%95%A0%EA%B1%B0%EB%83%90
-10. **일주일 내내** (traffic=21K, change=hot) - https://x.com/search?q=%EC%9D%BC%EC%A3%BC%EC%9D%BC%20%EB%82%B4%EB%82%B4
-11. **생일 축하** (traffic=실시간, change=hot) - https://x.com/search?q=%EC%83%9D%EC%9D%BC%20%EC%B6%95%ED%95%98
-12. **지뢰체크** (traffic=실시간, change=hot) - https://x.com/search?q=%EC%A7%80%EB%A2%B0%EC%B2%B4%ED%81%AC
-13. **레코드 공유** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%A0%88%EC%BD%94%EB%93%9C%20%EA%B3%B5%EC%9C%A0
-14. **메리 크리스마스** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%A9%94%EB%A6%AC%20%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4
-15. **따뜻한 팥죽** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%94%B0%EB%9C%BB%ED%95%9C%20%ED%8C%A5%EC%A3%BD
+3. **#봄툰BL사주** (traffic=실시간, change=hot) - https://x.com/search?q=%23%EB%B4%84%ED%88%B0BL%EC%82%AC%EC%A3%BC
+4. **#TheB_loves_ERIC** (traffic=실시간, change=hot) - https://x.com/search?q=%23TheB_loves_ERIC
+5. **리제 오하** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%A6%AC%EC%A0%9C%20%EC%98%A4%ED%95%98
+6. **#파스텔_연말결산** (traffic=실시간, change=hot) - https://x.com/search?q=%23%ED%8C%8C%EC%8A%A4%ED%85%94_%EC%97%B0%EB%A7%90%EA%B2%B0%EC%82%B0
+7. **가요대제전** (traffic=실시간, change=hot) - https://x.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%9C%EC%A0%84
+8. **레드 허벅지** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%A0%88%EB%93%9C%20%ED%97%88%EB%B2%85%EC%A7%80
+9. **운명의 공수 조합** (traffic=실시간, change=hot) - https://x.com/search?q=%EC%9A%B4%EB%AA%85%EC%9D%98%20%EA%B3%B5%EC%88%98%20%EC%A1%B0%ED%95%A9
+10. **플로팅캡** (traffic=실시간, change=hot) - https://x.com/search?q=%ED%94%8C%EB%A1%9C%ED%8C%85%EC%BA%A1
+11. **멜론 아티스트 레코드 공유** (traffic=실시간, change=hot) - https://x.com/search?q=%EB%A9%9C%EB%A1%A0%20%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8%20%EB%A0%88%EC%BD%94%EB%93%9C%20%EA%B3%B5%EC%9C%A0
+12. **#ArtistRecord2026** (traffic=실시간, change=hot) - https://x.com/search?q=%23ArtistRecord2026
+13. **일주일 내내** (traffic=22K, change=hot) - https://x.com/search?q=%EC%9D%BC%EC%A3%BC%EC%9D%BC%20%EB%82%B4%EB%82%B4
+14. **아티스트의 기록** (traffic=실시간, change=hot) - https://x.com/search?q=%EC%95%84%ED%8B%B0%EC%8A%A4%ED%8A%B8%EC%9D%98%20%EA%B8%B0%EB%A1%9D
+15. **학생총회** (traffic=실시간, change=hot) - https://x.com/search?q=%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C
 
 ## 네이버 실검 (Signal) (`signal`)
 _네이버 검색/뉴스 빅데이터 실시간 급상승_
 
-1. **김정은 핵무력 강화 견지** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EA%B9%80%EC%A0%95%EC%9D%80%20%ED%95%B5%EB%AC%B4%EB%A0%A5%20%EA%B0%95%ED%99%94%20%EA%B2%AC%EC%A7%80
-2. **연세대 결의안 가결** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%97%B0%EC%84%B8%EB%8C%80%20%EA%B2%B0%EC%9D%98%EC%95%88%20%EA%B0%80%EA%B2%B0
-3. **미 의회 반도체 수출통제** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EB%AF%B8%20%EC%9D%98%ED%9A%8C%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%88%98%EC%B6%9C%ED%86%B5%EC%A0%9C
-4. **뉴욕증시 나흘 상승** (traffic=실시간, change=+) - https://search.naver.com/search.naver?query=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20%EB%82%98%ED%9D%98%20%EC%83%81%EC%8A%B9
-5. **북한 노동당 전원회의** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EB%B6%81%ED%95%9C%20%EB%85%B8%EB%8F%99%EB%8B%B9%20%EC%A0%84%EC%9B%90%ED%9A%8C%EC%9D%98
-6. **이민정, 허경환 결혼 임신 제안** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%9D%B4%EB%AF%BC%EC%A0%95%2C%20%ED%97%88%EA%B2%BD%ED%99%98%20%EA%B2%B0%ED%98%BC%20%EC%9E%84%EC%8B%A0%20%EC%A0%9C%EC%95%88
-7. **오현규** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%98%A4%ED%98%84%EA%B7%9C
-8. **젠슨 황 신뢰 회복에 전념** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EC%8B%A0%EB%A2%B0%20%ED%9A%8C%EB%B3%B5%EC%97%90%20%EC%A0%84%EB%85%90
-9. **중견수** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%A4%91%EA%B2%AC%EC%88%98
-10. **트럼프 무연탄 관세** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AC%B4%EC%97%B0%ED%83%84%20%EA%B4%80%EC%84%B8
+1. **한화오션 기술유출 압수수색** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EA%B8%B0%EC%88%A0%EC%9C%A0%EC%B6%9C%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89
+2. **산업용 지역요금제 브리핑** (traffic=실시간, change=s) - https://search.naver.com/search.naver?query=%EC%82%B0%EC%97%85%EC%9A%A9%20%EC%A7%80%EC%97%AD%EC%9A%94%EA%B8%88%EC%A0%9C%20%EB%B8%8C%EB%A6%AC%ED%95%91
+3. **최시훈과 이혼한 에일리, 새 집 마련** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%B5%9C%EC%8B%9C%ED%9B%88%EA%B3%BC%20%EC%9D%B4%ED%98%BC%ED%95%9C%20%EC%97%90%EC%9D%BC%EB%A6%AC%2C%20%EC%83%88%20%EC%A7%91%20%EB%A7%88%EB%A0%A8
+4. **황정민 염정아 크로스2 컴백** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%ED%99%A9%EC%A0%95%EB%AF%BC%20%EC%97%BC%EC%A0%95%EC%95%84%20%ED%81%AC%EB%A1%9C%EC%8A%A42%20%EC%BB%B4%EB%B0%B1
+5. **공적주택 119만 가구** (traffic=실시간, change=s) - https://search.naver.com/search.naver?query=%EA%B3%B5%EC%A0%81%EC%A3%BC%ED%83%9D%20119%EB%A7%8C%20%EA%B0%80%EA%B5%AC
+6. **사쿠라 투표 1위** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%82%AC%EC%BF%A0%EB%9D%BC%20%ED%88%AC%ED%91%9C%201%EC%9C%84
+7. **스마트폰** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0
+8. **제니** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%A0%9C%EB%8B%88
+9. **GTX 삼성역 철근누락** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=GTX%20%EC%82%BC%EC%84%B1%EC%97%AD%20%EC%B2%A0%EA%B7%BC%EB%88%84%EB%9D%BD
+10. **생산적 금융 확대 계획** (traffic=실시간, change=n) - https://search.naver.com/search.naver?query=%EC%83%9D%EC%82%B0%EC%A0%81%20%EA%B8%88%EC%9C%B5%20%ED%99%95%EB%8C%80%20%EA%B3%84%ED%9A%8D
 
 ## 구글 트렌드 (Google) (`google`)
 _구글 코리아 일별 및 실시간 급상승 검색어_
 
-1. **자산** (traffic=200+, change=new) - https://www.google.com/search?q=%EC%9E%90%EC%82%B0
-   - [] "전통금융·크립토 융합 가속화"…해시키가 꼽은 '새해 디지털자산 10대 전망': https://marketin.edaily.co.kr/News/ReadE?newsId=04346006645680816
-   - [] [2026결산/가상자산] 코인 혹한기에도 판은 커졌다…금융·빅테크의 디지털자산 쟁탈전: https://www.ddaily.co.kr/page/view/2026121411145347085
-2. **투수** (traffic=200+, change=new) - https://www.google.com/search?q=%ED%88%AC%EC%88%98
-   - [] 롯데서 방출된 투수 최충연, 은퇴 후 지도자로 새출발: https://www.newsis.com/view/NISX20261220_0003916406
-   - [] 삼성 1차 지명에 AG 금메달까지 땄던 그 투수, 은퇴 후 뭐 하나 했더니…인천서 지도자 변신: https://biz.chosun.com/sports/baseball/2026/12/20/MFQWEOLCGVRTMMJVMQ2TKOLEMI/
-3. **s&p 500** (traffic=1000+, change=new) - https://www.google.com/search?q=s%26p%20500
-   - [] Major 3 Indexes Rise for 4 Consecutive Days Boosted by Big Tech Strength: https://news.sbs.co.kr/english/article.do?news_id=N1008903804
-   - [] New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6%: https://www.chosun.com/english/market-money-en/2026/12/22/EMKM7VC6IRDAPCG33S4DRWOYMI/
-4. **오현규** (traffic=5000+, change=new) - https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C
-   - [] '손흥민 옛 동료' 히샬리송, 토트넘 떠나 트라브존스포르행 합의…이적료 최대 1200만 유로: https://www.jemin.com/news/articleView.html?idxno=854091
-   - [] '토트넘 전격 합의' 초대박! 오현규 '韓 16호 프리미어리거 탄생' 청신호…'히샬리송 매각' 결정적 영향 미칠까: https://www.sportschosun.com/football/2026-12-21/202612220100125270009440
-5. **중견수** (traffic=200+, change=new) - https://www.google.com/search?q=%EC%A4%91%EA%B2%AC%EC%88%98
-   - [] 박성한·김주원에 'MVP' 김도영 가세…최고 유격수 경쟁 달아오른다: https://www.newsis.com/view/NISX20261221_0003917968
-   - [] ‘유격수 옵션’ 한 명 사라진 KIA…‘유격수 김도영’ 안착, 더 중요해졌다 [SS포커스]: https://www.sportsseoul.com/news/read/1657768
-6. **대한민국 국회 법제사법위원회** (traffic=2000+, change=new) - https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C%20%EB%B2%95%EC%A0%9C%EC%82%AC%EB%B2%95%EC%9C%84%EC%9B%90%ED%9A%8C
-   - [] "계엄날 썼다던 성명서 내라"…"직권남용" 맞서자 ‘발칵’: https://news.jtbc.co.kr/article/NB12334116
-   - [] 민주당-대법원 충돌…“조희대는 범죄자”, “직권 남용”: https://news.kbs.co.kr/news/view.do?ncd=8744818
-7. **로보택시** (traffic=200+, change=new) - https://www.google.com/search?q=%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C
-   - [] 자율주행차가 3000대나 달린다고?! - 전체 | 카드/한컷 | 멀티미디어: https://www.korea.kr/multi/visualNewsView.do?newsId=148978375
-   - [] 미중은 무인택시 달리는데...한국 자율주행 '걸음마': https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612211102010109
-8. **chelsea đấu với aston villa** (traffic=200+, change=new) - https://www.google.com/search?q=chelsea%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20aston%20villa
-   - [] Kết quả bóng đá Chelsea - Aston Villa: "Song tấu" đáng sợ (Ngoại hạng Anh): https://www.24h.com.vn/bong-da/video-bong-da-chelsea-aston-villa-song-tau-dang-so-ngoai-hang-anh-c48a1821098.html
-   - [] ΖΩΝΤΑΝΑ Τσέλσι εναντίον Άστον Βίλα: Ο αγώνας βρίσκεται σε εξέλιξη: https://www.vietnam.vn/el/truc-tieptruc-tiep-chelsea-vs-aston-villa-tran-dau-dang-dien-ra
-9. **พยากรณ์อากาศ** (traffic=100+, change=new) - https://www.google.com/search?q=%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8
-   - [] สภาพอากาศวันนี้ -27 ธ.ค.เหนือ อีสาน อุณหภูมิลดลง ยอดดอยหนาวจัด -ใต้ฝนฟ้าคะนอง: https://www.thansettakij.com/general-news/676325
-   - [] THE STANDARD. . ลมหนาวมาแล้ว แต่จะหนาวถึงเมื่อไหร่? #TheStandardNewsDigest: https://www.facebook.com/thestandardth/videos/%E0%B8%A5%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%A1%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-%E0%B9%81%E0%B8%95%E0%B9%88%E0%B8%88%E0%B8%B0%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%A1%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B9%84%E0%B8%AB%E0%B8%A3%E0%B9%88-thestandardnewsdigest/1529276802642023/
-10. **엔비디아 주가** (traffic=100+, change=new) - https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80
-   - [] 중국발 메모리 수요둔화… 삼전닉스, 빅테크 의존도 커진다: https://www.mt.co.kr/industry/2026/12/22/2026122119461985998
-   - [] 美하원도 대중국 반도체 수출통제법 가결…트럼프 서명만 남아: https://www.donga.com/news/Inter/article/all/20261222/135243576/1
+1. **국무회 의** (traffic=1000+, change=new) - https://www.google.com/search?q=%EA%B5%AD%EB%AC%B4%ED%9A%8C%20%EC%9D%98
+   - [] [속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”: https://www.khan.co.kr/article/202612221023001
+   - [] 이 대통령 "갈등 언제나 있기 마련…새해 국정패러다임 전환": https://www.yonhapnewstv.co.kr/news/MYH20261222142702eRk
+2. **전기 요금** (traffic=200+, change=new) - https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9A%94%EA%B8%88
+   - [] 내년 4월 산업용 전기요금 지역별 차등…남부권 kWh당 최대 16.4원↓: https://www.yna.co.kr/view/AKR20261222064100530
+   - [] 산업 지역별 전기료·LMP 내년 4월 도입…한전 재무대책 상반기 발표: https://m.ekn.kr/view.php?key=20261222024436676
+3. **스마트폰** (traffic=200+, change=new) - https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0
+   - [] LGU+, AI 안심·교육 기능 담은 키즈용 무너폰3 출시: https://www.yna.co.kr/view/AKR20261222036400017
+   - [] LG유플러스, AI로 유해 이미지 감지하는 ‘U+ 키즈폰 무너폰3’ 출시... 출고가 35만2000원: https://biz.chosun.com/it-science/ict/2026/12/22/LOWZXY6P4BB5NAL2PX5J65T2SA/
+4. **제니** (traffic=1000+, change=new) - https://www.google.com/search?q=%EC%A0%9C%EB%8B%88
+   - [] 제니 리허설 영상에 때아닌 몸매 품평…"연예인도 사람" 반박: https://www.yonhapnewstv.co.kr/news/AKR20261222090358Hyo
+   - [] “여성 신체 평가 멈추세요”…제니 리허설 영상 공개에 외모 품평 논란: https://www.mk.co.kr/news/hot-issues/12239241
+5. **존리** (traffic=200+, change=new) - https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC
+   - [] "수익률 30%라서 판다? 부적절…코스피 5만도 가능" 존리 대표 조언: https://www.mt.co.kr/stock/2026/12/22/2026122209053255313
+   - [] 코스피 5000대인데…존리 "1만 넘어 5만도 가능" 조건은?: https://marketin.edaily.co.kr/News/ReadE?newsId=03178326645680816
+6. **현행범** (traffic=200+, change=new) - https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94
+   - [] “가족들이 내 물건 건드려 화났다” 집에 불 지른 60대: https://www.khan.co.kr/article/202612212258001
+   - [] 가족이 물건 건드리자 자택에 불 지른 60대 체포: https://www.yna.co.kr/view/AKR20261221169400054
+7. **카를로스 알카라스** (traffic=500+, change=new) - https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%95%8C%EC%B9%B4%EB%9D%BC%EC%8A%A4
+   - [] 카를로스 알카라스 스포츠맨십상 수상 “미소를 지으며 떠난다”: https://news.jkn.co.kr/post/1186118
+   - [] 알카라즈는 2026년 시즌에 조코비치보다 더 나은 기록을 가지고 있습니다.: https://www.vietnam.vn/ko/alcaraz-co-mot-chi-so-vuot-djokovic-o-mua-giai-2026
+8. **인공지능** (traffic=500+, change=new) - https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5
+   - [] KT·LGU+, 피클과 나란히 맞손…인프라·통신 협력(종합): https://www.yna.co.kr/view/AKR20261222059451017
+   - [] AI 에이전트 판 커진다…LG유플러스, ‘피클’과 전방위 협력: https://www.donga.com/news/Economy/article/all/20261222/135245594/1
+9. **동부건설** (traffic=1000+, change=new) - https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4
+   - [] 동부건설, 송도 반도체 테스트 공장 13개월 만에 완공: https://www.viva100.com/article/20261222500633
+   - [] 동부건설, 앰코테크놀로지 송도사업장 테스트동 준공…1903억 규모: https://www.newspim.com/news/view/20261222000739
+10. **개인정보** (traffic=200+, change=new) - https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4
+   - [] 나라별로 다른 아동 개인정보 보호…APEC 21개국 실태 첫 비교: https://www.yna.co.kr/view/AKR20261222043700530
+   - [] 개인정보위·KISA,아동·청소년 개인정보 보호 법·정책 연구 결과 공개: http://www.asiatoday.co.kr/kn/view.php?key=20261222010009103
 
 ## 네이트 실검 (Nate) (`nate`)
 _네이트 포털 실시간 이슈 키워드 1~10위_
 
-1. **연세대 규탄 가결** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EC%97%B0%EC%84%B8%EB%8C%80%20%EA%B7%9C%ED%83%84%20%EA%B0%80%EA%B2%B0
-2. **허경환** (traffic=실시간, change=s) - https://search.daum.net/nate?q=%ED%97%88%EA%B2%BD%ED%99%98
-3. **김정은 핵무력 견지** (traffic=실시간, change=s) - https://search.daum.net/nate?q=%EA%B9%80%EC%A0%95%EC%9D%80%20%ED%95%B5%EB%AC%B4%EB%A0%A5%20%EA%B2%AC%EC%A7%80
-4. **노동당 전원회의 진행** (traffic=실시간, change=s) - https://search.daum.net/nate?q=%EB%85%B8%EB%8F%99%EB%8B%B9%20%EC%A0%84%EC%9B%90%ED%9A%8C%EC%9D%98%20%EC%A7%84%ED%96%89
-5. **이지혜 딸 결국** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EC%9D%B4%EC%A7%80%ED%98%9C%20%EB%94%B8%20%EA%B2%B0%EA%B5%AD
-6. **뉴욕증시 연속 상승** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EB%89%B4%EC%9A%95%EC%A6%9D%EC%8B%9C%20%EC%97%B0%EC%86%8D%20%EC%83%81%EC%8A%B9
-7. **머스크 스페이스X 美** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EB%A8%B8%EC%8A%A4%ED%81%AC%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4X%20%E7%BE%8E
-8. **젠슨 황 리더** (traffic=-7, change=-) - https://search.daum.net/nate?q=%EC%A0%A0%EC%8A%A8%20%ED%99%A9%20%EB%A6%AC%EB%8D%94
-9. **생산자물가 만에 하락** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EC%83%9D%EC%82%B0%EC%9E%90%EB%AC%BC%EA%B0%80%20%EB%A7%8C%EC%97%90%20%ED%95%98%EB%9D%BD
-10. **박군 시험관 시술** (traffic=-4, change=-) - https://search.daum.net/nate?q=%EB%B0%95%EA%B5%B0%20%EC%8B%9C%ED%97%98%EA%B4%80%20%EC%8B%9C%EC%88%A0
+1. **한국은행 지방이전 반대** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84%20%EB%B0%98%EB%8C%80
+2. **KFA 모레노 감독** (traffic=실시간, change=n) - https://search.daum.net/nate?q=KFA%20%EB%AA%A8%EB%A0%88%EB%85%B8%20%EA%B0%90%EB%8F%85
+3. **황정민 염정아 크로스2** (traffic=-1, change=-) - https://search.daum.net/nate?q=%ED%99%A9%EC%A0%95%EB%AF%BC%20%EC%97%BC%EC%A0%95%EC%95%84%20%ED%81%AC%EB%A1%9C%EC%8A%A42
+4. **범농협 준법감시위원회** (traffic=+4, change=+) - https://search.daum.net/nate?q=%EB%B2%94%EB%86%8D%ED%98%91%20%EC%A4%80%EB%B2%95%EA%B0%90%EC%8B%9C%EC%9C%84%EC%9B%90%ED%9A%8C
+5. **최시훈** (traffic=-1, change=-) - https://search.daum.net/nate?q=%EC%B5%9C%EC%8B%9C%ED%9B%88
+6. **산업용 지역요금제 추진** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EC%82%B0%EC%97%85%EC%9A%A9%20%EC%A7%80%EC%97%AD%EC%9A%94%EA%B8%88%EC%A0%9C%20%EC%B6%94%EC%A7%84
+7. **애쉬 일방적 주장** (traffic=실시간, change=n) - https://search.daum.net/nate?q=%EC%95%A0%EC%89%AC%20%EC%9D%BC%EB%B0%A9%EC%A0%81%20%EC%A3%BC%EC%9E%A5
+8. **발언하는 정점식 원내대표** (traffic=+2, change=+) - https://search.daum.net/nate?q=%EB%B0%9C%EC%96%B8%ED%95%98%EB%8A%94%20%EC%A0%95%EC%A0%90%EC%8B%9D%20%EC%9B%90%EB%82%B4%EB%8C%80%ED%91%9C
+9. **중수청 한화오션 압수수색** (traffic=-2, change=-) - https://search.daum.net/nate?q=%EC%A4%91%EC%88%98%EC%B2%AD%20%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98%20%EC%95%95%EC%88%98%EC%88%98%EC%83%89
+10. **허경환** (traffic=-4, change=-) - https://search.daum.net/nate?q=%ED%97%88%EA%B2%BD%ED%99%98
 
 ## 네이버 랭킹 뉴스 (`naver_news`)
 _주요 언론사별 최다 조회 뉴스 헤드라인_
 
-1. **"큰 게 온다, 즉시 대피할 준비" 정부 경고…홋카이도서 도쿄까지 초긴장** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/277/0005859328?ntype=RANKING
-2. **매주 반찬 50만원어치 사 간 유재석…폐업 위기 가게 살린 미담** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/014/0005622679?ntype=RANKING
-3. **[속보] 뉴욕증시, 기술주 강세에 나흘 연속 상승…‘산타 랠리’ 기대** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/016/0002740084?ntype=RANKING
-4. **하루 4시간 자며 '스리잡'‥아내 항암제값 대려 대출까지** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/214/0001543540?ntype=RANKING
-5. **가출 친모, 갑자기 나타나 숨진 아이 '공탁금' 챙겼다** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/437/0000526689?ntype=RANKING
-6. **[속보] 미 하원서 반도체 수출 통제 법안 가결…트럼프에 송부** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/008/0005458539?ntype=RANKING
-7. **하와이 '250억' 저택에 살길래…무슨 돈으로 샀나 봤더니** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/215/0001277018?ntype=RANKING
-8. **“전교 꼴찌→6등, 그때 뇌 망가졌다” 조현병 교수의 후회** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/025/0003574281?ntype=RANKING
-9. **'하정우 결혼식 답례품' 편의점에?…'5만원대 가성비' 샴페인 마셔보니 [르포]** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/018/0006428814?ntype=RANKING
-10. **중대·부산대·연대 학생총회서 曺탄핵소추 규탄결의 채택…확산세** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/001/0016512772?ntype=RANKING
+1. **아우디 몰다 담벼락 박은 30대男, 도주 후 소주 ‘병나발’… ‘김호중 방지법’에 벌금 2000만원 선고** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/081/0003711200?ntype=RANKING
+2. **李, 경찰청장 칭찬하면서도 ‘상관’ 한준호 언급은 無** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/366/0001213278?ntype=RANKING
+3. **前 국힘 의원 110명 "탄핵 철회·한준호 파면…당은 대통합해야"** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/421/0009358652?ntype=RANKING
+4. **내년 1월 1일부터 혼인신고하면 100만원 지원금…아이 낳으면 최대 2천만원(종합)** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/088/0001047219?ntype=RANKING
+5. **[속보] '김호중 방지법' 첫 적용…음주운전 후 술 마신 30대 벌금형** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/654/0000218510?ntype=RANKING
+6. **日 신주쿠 횡단보도서 ‘강남스타일’ 떼춤 춘 한국 여성들…비판에 “왜 민폐냐”** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/016/0002740279?ntype=RANKING
+7. **50조 푸는 '3대 민생 프로젝트'…지방 이주 주택연금 허용·청년 대출 39세까지** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/656/0000196229?ntype=RANKING
+8. **"한번도 안쉬고 매달 했는데..." 박군·한영, 2년 넘게 한 시험관 시술 중단한 이유** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/014/0005622921?ntype=RANKING
+9. **[단독] "바지·속옷 벗기고 추행도"...가해 병사들 경찰 수사** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/052/0002450106?ntype=RANKING
+10. **[속보] “신고 안 할게, 250만원”…지하철 몰카범 6명 ‘참교육’커녕 돈 뜯던 40대 철창행** (traffic=랭킹뉴스, change=hot) - https://n.news.naver.com/article/029/0003065779?ntype=RANKING
 
 ## 커뮤니티 핫토픽 (`community`)
 _국내 대형 커뮤니티(네이트판) 실시간 인기글_
 
-1. **그녀는** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784925
-2. **너무 똑부러져서** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784536
-3. **어떻게 마음을 전하는게 좋을까** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785194
-4. **1년후 주재원가니 당장 퇴사하고 애보라는 남편** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784218
-5. **내 마음이** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784954
-6. **하품은 입 가리고 하는 게 예의라는 거 못 배운거야?** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784189
-7. **고은아 월세 훔쳐 간 선배 언니** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784619
-8. **나 남자가 너무좋아 미치겠음** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784437
-9. **한마디만 해주면 좋겠다..** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784982
-10. **참을걸** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784830
-11. **오히려 너무 좋아해서** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784857
-12. **눈이었는데** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784935
-13. **서운하네요. 생일이 곧있으면 다가오는데** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784747
-14. **이 커플은 진짜 서로 잘 만난 듯** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784630
-15. **그 사람은 어떤 맘일까.** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784983
+1. **고은아 월세 훔쳐 간 선배 언니** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784619
+2. **비혼주의자가 남자랑 하룻밤 보내는거** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785514
+3. **명언터진 방탄 뷔** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785668
+4. **근데 괜찮은 남자들은 이미 다 유부남임** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784915
+5. **이 커플은 진짜 서로 잘 만난 듯** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784630
+6. **서운하네요. 생일이 곧있으면 다가오는데** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784747
+7. **그녀는** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784925
+8. **급하게 한 결혼 후회됩니다** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785588
+9. **청모 당일 노쇼 이해됨?** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784746
+10. **남사친이랑 실수했는데 제발좀 도와주세요** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785608
+11. **어떻게 마음을 전하는게 좋을까** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785194
+12. **아이입장에서 엄마 과거직업이 노래방도우미** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785532
+13. **내 마음이** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784954
+14. **결혼 생활 이게 맞는건가요** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375784896
+15. **얘들아 친구가 자꾸 후려치면 어떻게 해야됨** (traffic=커뮤니티, change=hot) - https://pann.nate.com/talk/375785888
 
 ## 주요 언론 속보 (`google_news`)
 _국내 주요 언론사 실시간 헤드라인 속보 (구글 뉴스)_
 
-1. **연세대 학생총회도 개의…조희대 탄핵 입장 논의** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMidEFVX3lxTE1xTjZOanEzN0p2Zl9qWjNJOGpELVhHcFNXZUFmVHVxcFhRSmpWSkZ0TkM5aDlhYUZJQWRXTzhiT2hNbjQ0ck9zWlAzbHZ6eW42VUttcDlGZlM0ekZZVy1GVGJ0LUExYkJaRi1VZWNSY2Fxd0dY?oc=5
-2. **[속보] 김정은 "핵무력 강화노선 견지‥일방적 현상변경시도 용납 안해"** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMiekFVX3lxTE40ZnB5Q05kV0dxcnd2LXlvaUVfTEZLdmJtdUZ1WWlzbXN1b2RIcHBUQWdBdkZ4Z0JiQ3M2cktOTXJDZkZHR3c3dmxVZmF0M0Q3a3pURXI3UFJ4Tno2STNNRVJMaDhXalNIMThXOXVFdERQdkNYSXNoLUVR0gF6QVVfeXFMUDd6MmRQV2RiTDNhVmVPRkJiNlF0OUJzSjgxUkdTZXZydkFNSmIxdEl0MTdQU3pSUVptWk1udGhSWWRXTEVKbDZkNnhfZV9YY2JSS0Q4Vi00MWNZeHg3Y3hVaXRtWHhVQm1SVGp6WWRvSHBGR1l1QVVYZnc?oc=5
-3. **‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR]** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5
-4. **"우리도 거리로" "진영 대결 땐 해볼만"… 탄핵 반전 노리는 여권** (traffic=조선일보, change=new) - https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDZwT2VFeEZ4SW05X05IY096LTNUQmZnNmpQQWxrTUF1OGxlUkh6czlXOF90WEcxNUlDM21HeVJoV2ZOMVYtbkNGR1FMcms5NExJODlwY05kNEZpV2ozNVdzYXF6Mmc4b3ZOOFVlNENWQWRKNFEwdGhwVktub19JWXNCcERxVUp5UTJDZXhVdTY?oc=5
-5. **“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5
-6. **국힘 투톱 ‘대여투쟁’ 엇갈린 행보…‘탄핵 공동전선’ 각자도생** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMiakFVX3lxTE5IZXFtNFJlNkVwNlNnREYxcXBpMWFGVkx3LWVtQUwtTFZkYk1lcVZheHpZbWZ4a0Z5MDI5UE5RS1dhSzJadGtXeS1LMGJ0RFRhMzBBMWtSa2RHTng2R1ZEYWhkLVV0aGx4aVE?oc=5
-7. **[속보]검은 넥타이 매고 법관대표회의 “대법원장 탄핵소추, 깊은 우려와 유감” 이례적 입장문 낭독** (traffic=경향신문, change=new) - https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3dGZkeUhmLUNyWWV1aVZWWDB6dVpPSGZYaE5ZRmF6SDItU3RZZTRCUU01Ymt2VjY4cVRVVkd6eEhENXJIMDNIV2ZDMU9TdElpQlBUTExVU3ppQdIBX0FVX3lxTE9aTlZsUjRhSmoybWdKRFBFMDNCTVJtSmR3UG83SzZpdjRPV0NTYnNxcDNqbEJwX18xOUVYQ2w1ZzZ4OUFldFdFajZEd0FaamVxX0RNTGZKUDdjRlRYLW5B?oc=5
-8. **[날씨] 동짓날 수도권·제주 가끔 구름 많아‥출근길 영하권 추위** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTFB1MU8zdUFJWW5LTmJhOWxXNlNpc1RsWW9VR3oteXJqRHlDeVpRR3JXUjhWNzMyOWE3bWhNcy1rdGxaVU1oQnVFUzE4MXdEYVZWY3lfb0xHVnlrS01QeDB4OTZycUtNQldaOGdIZUJMYzNJM0dvR25XNNIBeEFVX3lxTE1GNXEwbUowbWppWkJLVVFzYWRkc1RXY210NHR1VHdENU5CY3NtOFVJNVl0MEZ4andiQTF0b2hIZ25CZHhEdUFLbnZzTzRFa3VhbkxlWVFkVmNUN2ZQazlNNlB1UFBtY25udENYNEViT1lrTGg3UXZvNg?oc=5
-9. **[사설]알고리즘 지옥에 갇힌 10대… 중독성 ‘무한스크롤’ 규제해야** (traffic=동아일보, change=new) - https://news.google.com/rss/articles/CBMidkFVX3lxTE1obklRX2NmZzJrOXNXbWt0MDlySTE4MFZiREhqaWVzcmMxVkVVcnJWbjhsRWdWRWstZkM0X0VYRjlnVzVQdEZUVHVwS1UwX1libE9xUGdLMjhoVXZadC1UOGg1LVV3UFMtWE4wWFY1Mmw5ckI3RWfSAWZBVV95cUxOUVhNVmtiQl9VM19OZ1FIa2NwMzRDVXBma2c0NjEwZk1oc0k2NEdPSkN4Q3l4TmJSVEM5bk91TmlWMkRYbjlxVi1BT05EbzV3SU5yM2Fyejl2M1FoOUxVWmdTNUgzbFE?oc=5
-10. **최민희 ‘당원권 2년 정지’ 확정…정청래 “권력횡포”, 친청계도 반발** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRW02SkhWV1RIUFFDTXpJVkloR0Nld2pDcFdsbmtXSG1lMzl4OTNEODdOOThhMER1NmgxbjJvU0VFR1RzLWhjNEVVZmhhV3pqbWNzN244dGtxUm1LZkpJbGdNRmZDNThwNWctbWpoTW4xbEli?oc=5
-11. **유엔, 65년 만에 ‘임시 총장’ 체제…상임이사국 갈등에 후임 선출 불발** (traffic=조선일보, change=new) - https://news.google.com/rss/articles/CBMingFBVV95cUxPZk80NEFSOHB3ZGtGMTBLdzJUVU1OZ2kwSlFibW5ocDByRzFDdEVXaWNPUHlBWllNcVlMNEF6bmFvdlp0cTJlNklncUd4dHhfWjMycDdQZ21ZMUQ1WVRoU08xVVBIS3VkSXdvUzBlblV4YkhVUnd0WTRzOEJRdENjYk85S1RoWVF5X0lFdXN4VUpjbkR3Yk1PMU1zTjZqZw?oc=5
-12. **이스라엘 대통령, 아이젠코트·네타냐후 면담…"국가 분열 막아야"** (traffic=뉴스1, change=new) - https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yUGhDN2F3bWVqNWtBdktlLXFpZF82a1I0X3VrVzFQWGIxUW94QVUtaVJHaGJJTzlDMXBhd2xnNV82b2xJQW9ucXpKLW1MZllITjhqazVGVU9jSXV4dzNoUXN3?oc=5
-13. **이란 혁명수비대 "미국 해상봉쇄 곧 돌파…항모 배치는 낭비"** (traffic=연합뉴스TV, change=new) - https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBuRTFfc2pHT3NMMzR4Sk9ORVdiWUFnWUZJZUQzbXU4Wm1EVm0xYWh6eHhvRTdSUlZ5blZKclYyS2RoNFRabjQ3elU0aGxWNVRQdDRIOUM5bVh0cktVX0d5X29MeDlYTE0?oc=5
-14. **이스라엘 총리실 "트럼프-아이젠코트 회담, 이란 핵 대응 집중"** (traffic=연합뉴스, change=new) - https://news.google.com/rss/articles/CBMiW0FVX3lxTE92OWxwRW1Tc0dyNG11OEhhZEtQSDI4S2RXeHN4cU9JZTFxRUh0WUlBWmlqbFQ2bXpVSnBtSFdGVGlXR1BOd21hbWtDT0k5TFo1dTNWTTZuN2licU3SAWBBVV95cUxOV0FMbDZKbnplVWkyNmcyVE5kYVh4aDg2ZWhHaTBDUGliQTdUbVpkdndDZ1dkeWJBd3ZfVkpFZXVyQ3lrdV9xaW8zdUVEdGhwQVlrNDl0RWZZUERkd2lkMWQ?oc=5
-15. **삼전 4% 뛰고 현대차 15% 급등…코스피 5300 코앞, 산타랠리 시작됐나** (traffic=머니투데이, change=new) - https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSDY1VkVRNnBCOHk3LXNDdW9QSTV5c19RY1F1aWs3aXB5cHc5T1dCamU1QzNOTUFFeDJib1BoSkxMdkVXY0UtZEpsaWNIYU94NHEwZG1ibnVsSGQwVnE2UHdnMmlRbElj0gFuQVVfeXFMTVRueDVzUUg1cU9OLW5KeUYwcEM4b3k3TGR6Y004dXZIV1Ayb2tORFZyRHVzTXA3MkFyR3BxWmsxNzVNUThHeUVuanM5b0sxb0lWXzlVRHVJeWpyd0thRGI4ZzZXOWR1Y09paUN2aFE?oc=5
+1. **이 대통령, 국힘 겨냥 “‘부당한 요구 왜 당했나’ 공격, 국익 부합 못 해”** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUFMxVTUxWVFtT1M1MlkySmpneENXblhWeDV2dVhsbU5udV9Lclp4aVNDb2ItdFg5VlpObkRnaVRhVXJSZHItZDZWdElQaGt5TU8zMmR4YnI4TTBKOWZPajViYzkwWEdqWGUw?oc=5
+2. **학생총회에 여당 내 의견 분분‥"조희대 비판 없어"·"정치개혁 필요"** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMiekFVX3lxTE80bnl5bDgwVVRxa3NHYWxFS1UxV2pRY1ZWOFRCTDY4SFdJYmlETWxKb0hqZDdHQV8zcG9oQzFtRWF6RW9PeUdpSk5ZQlJqZy04MWJmUkFxc3drU1pnN1lkRHl0YTI1dkhnVG5fWGdudExLMk5TUFJvNDhR0gF6QVVfeXFMUGprSHR6cmFGck8wampmRUstWHFSVXNSeENkT2FhWExabFdsMGFibjdfRnZYSjRBZ2lnSE02bUdNM2E4Y1dZdUZXd09GQ2lONjMwejlvSHZEaGgzT2hOMlJIcVlaa0hiMVV6RVprV2dMZnlpVlRfemZCYUE?oc=5
+3. **주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼”** (traffic=경향신문, change=new) - https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZ9IBX0FVX3lxTFBHb0ZZVExtNm5pc21aUU9OQllOS2ZGZzl2ZmUwNTB0S1YxNlFMRTZSY1FUZmVlUy0yOW5RVFlCTndTakpLU2F2c0ZEc3VjdnBfRllkaXhtbVJ0dzVQQWhv?oc=5
+4. **"핵보유 인정부터"...김정은, 트럼프 향해 던진 메시지 [이슈톺]** (traffic=YTN, change=new) - https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yM3RycFZ6M0FBZTFFTnNyalEwb3lRNXFhd3pEWUk3el9kQXZDRXJrQnhCV09DMFoyNUJxcFZqVkNtOFhhMUJiTUlCNnZGSU9Ld0NFSFZqaU5uUy15d1E?oc=5
+5. **울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5
+6. **이란 "미국이 영공 침범…미군 쿠웨이트 기지 공격"** (traffic=한국경제, change=new) - https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pUWNXbEpVQk9GZVhNVWQtdmhjV3ktQjR5Nk5GYkdGTnlaZEpZLUh6eVk4ZzBxODV2VWFFU2g5dmJKNEo3cFN0MHd1Y0V1Q25yX3VnanEycGRxZw?oc=5
+7. **김민석, 대학가 ‘조희대 탄핵소추 대학가 규탄 성명’에 “소통해서 방법 찾겠다”** (traffic=경향신문, change=new) - https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RX09uWG54NkJyem1HMFltQ21CcG9sZVJNYjd1aWVUeHNzM3dWZGlYc3diY3ByVjJZcEwxeXFXa3RfVzNKZGFtUUUxd0JVSnJ1RWh3dEVOWk5pUdIBX0FVX3lxTE1SOGIxeEg5WFkwRXVyWm5qUnZQLTlMZWtIeDF0cU5DdzlkUUZneGpfWmpQU3FLV25UUjZqQnNRcHdXUmtoZUFhYVdScXpzMGRzaVdkYmdxdGo2dlRaZnhF?oc=5
+8. **조희대 대법원장 측 "재판관 기피·직무정지 가처분, 29일 전 결론"** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTE9BeklwM1J4RnB5RkhqcmpucnhCcm5CNXJoM05xenJNV1IwYWI3RmpJd05xTTJVdk9NV0pYTVRxS0NwODdrVjZKTGJ3TG9TM2tTdjl3LW9leFluSXR1bElpR18yN3hzMzl5NHVtN1ZEcTNXZFNldVliUQ?oc=5
+9. **트럼프 ‘미군 철수’ 말에… 자주파 “전작권 놓고 나가라 하자”** (traffic=조선일보, change=new) - https://news.google.com/rss/articles/CBMikgFBVV95cUxNak4yWVJhZGh3bDVHemtEeWFxSkJnWXNsUHljUkRnUFVYdEJmOUQtM0tEbko2TFFjd3RmNGR3MDl1OExpcS1oT0RJc1B0SWNwRExqVnAwTlpMNnk5SkhTSVFpRHRidlpITkQ1NWh4SVhRUlVFU1dId3pZX1VtUEd1bERFaFhCWkpGX1RDSzJFR1BmUQ?oc=5
+10. **'대법관 후보 재제청 요구' 권한쟁의, 헌재 내일 결론** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMieEFVX3lxTE1HWHNwdVRNbnNaME56UURTRkNLYWFRdlh4RTB1czNBOEpMNkt3WEo4TEFVS0E5N0JQcm5ZdGpQQjZwR0FLX2RUbkxlQm44M1IyY1hiSmZOTHloWm9aaFF6dk1DaGdYVnIzbElFLTVTOUJhQlBtaVgwUdIBeEFVX3lxTE5scmhSRDV3c0c1M0NmSUw4LVAwSUZtaFNrdU81N2Q1WnRpOWhOV3luOENHcGNDX0hYcFEySTQ3UkNZZTRXVFQybmEzQnBBSVAtcTdtWDV4WE9zT0lfazh0c0dWaTQ4LVJMVXZZdjNDZDhjWVJoV0xlWA?oc=5
+11. **네타냐후 "미국 없이 이란 공습 준비…아이젠코트 총리가 취소"** (traffic=연합뉴스TV, change=new) - https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CdXNGY0RNczdwXzl2T0pZa3Q0bXFScm55d0N1ekhFMXY3b1p2WTJLSm5FVWp5Tk15VHhyUUFqa2MzX0o4RDQ1OHdsVEdoTnpZSGhrMlIyaTVRcU1MLTFsZTZ5SjFBLVU?oc=5
+12. **우크라이나 공격으로 크림대교 철도 운행 전면 중단** (traffic=VOA 한국어 홈페이지, change=new) - https://news.google.com/rss/articles/CBMiaEFVX3lxTE56Z3lsUHVvSm83TDd2cTlQVkFMWnZXRVZCNUdCRF9vWjhmbjF6eFM0M1dwYXZ6VFFtTGtRRlpmZ1Y0eTRDSWI4TVhaQ0h2UjV2SjNyWjBUVnc0SjF3eWU1ZjBBNG8wZ19l0gFrQVVfeXFMTzNnZVdlN0xMZ0tCblhmSnpuWDNRdVVDTzBXYmhMLWVtZk9xSHU1VHBteVFMa0JZcTQwV29PQW1qeDIwZ0lZb2ZCX0JIX0IwT0ZwNHdPRVdPS2dlQlNmdkpvUW9UdzlLZWg1VkU?oc=5
+13. **유엔 사무총장 선출 불발‥65년 만에 임시 수장 체제** (traffic=MBC 뉴스, change=new) - https://news.google.com/rss/articles/CBMidkFVX3lxTE9XeFhCckhVZTFydUpLYkFoak9BakxyMkJDS3V1dWlpZ2V0Q0hqZzRxbTA2Mm9iVWxmal9QZ0dMUEc4dHBkVHF0WmhlQzRCOTNsaGxjSDFsZEw2SGJRV1pCV09nbUxPN2xFdjNETkQ0TUx0OXh2Z3fSAXZBVV95cUxNX0Z4TE9adU5GUnRFbzd1RmxYd3M5U1BhcHRZbWl5Ti04VXE2OUh2NTRsNExmRmU0aEtIQ2d1Sk9BQ0RSWXA5SnhsbkQ4VTZLZjVEQ3hENWgzMDFDMjNqRklZYnRUbVd4NzNGQm5JYk0yOHJTRFBR?oc=5
+14. **이란 혁명수비대 "美 해상봉쇄 곧 돌파…항모 배치는 낭비"** (traffic=연합뉴스, change=new) - https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LODlfTnluWU5ZaktBRGpza21ZbEdoQ3F5ejJyVjhjX1NOX2dnTDJVcDMxeUdYWEE0ZU8tQ2FqSDlTZ29HdXN6dWVReHFpb1FRZ1NrMnlDeXJuNFHSAWBBVV95cUxOZ2RQVnJRbS14ZFduRmN2Zkh0WDRHTExGR2FXMW45WXgtM0pGVE9Zc0todjVzYkE1aUc1OWNibERDeHBrclQ3MUxsZEhSSE42TnZzS3BSbU1CZEhFa285LVE?oc=5
+15. **‘일자리·서민금융·주거’에 50조 투입…3.9% 성장 전망에도 양극화 심화** (traffic=한겨레, change=new) - https://news.google.com/rss/articles/CBMickFVX3lxTE1sbzcyWVRNNDE3ZXBqRlZGaVhyekFZRVI4LTNBR1czLXczYnFCVEFfcmhjNXgwZXFRVWlrSnU4aVpxTDI4VENSNXk5RkppRFkwUkxhR0pSSEhVd3BRVEFFOGR5aVdmczFtN2E0Z19ySUZYZw?oc=5
